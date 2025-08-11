@@ -37,6 +37,8 @@ services:
     depends_on:
       airbyte-db:
         condition: service_healthy
+      airbyte-bootloader:
+        condition: service_completed_successfully
       temporal:
         condition: service_started
     ports:
@@ -58,8 +60,12 @@ services:
       - AIRBYTE_VERSION=0.50.48
       - TEMPORAL_HOST=temporal:7233
       - TEMPORAL_WORKFLOW_POLL_THREAD_COUNT=4
-      - AIRBYTE_FLYWAY_CONFIGS_MINIMUM_MIGRATION_VERSION=0.50.48.001
-      - AIRBYTE_FLYWAY_JOBS_MINIMUM_MIGRATION_VERSION=0.50.48.001
+      
+      # Flyway Configuration - Set to 0 to allow all migrations
+      - AIRBYTE_FLYWAY_CONFIGS_MINIMUM_MIGRATION_VERSION=0
+      - AIRBYTE_FLYWAY_JOBS_MINIMUM_MIGRATION_VERSION=0
+      - CONFIGS_DATABASE_INITIALIZATION_TIMEOUT_MS=600000
+      - JOBS_DATABASE_INITIALIZATION_TIMEOUT_MS=600000
     volumes:
       - airbyte-data:/data
       - ./airbyte/workspace:/workspace
@@ -68,8 +74,8 @@ services:
       test: ["CMD", "curl", "-f", "http://localhost:8001/api/v1/health"]
       interval: 30s
       timeout: 10s
-      retries: 3
-      start_period: 40s
+      retries: 5
+      start_period: 60s
       
   ### 🔹 TEMPORAL - Orquestração de tarefas
   temporal:
@@ -99,9 +105,28 @@ services:
       - airbyte-db-data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U airbyte -d airbyte"]
-      interval: 5s
+      interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 10
+      start_period: 30s
+
+  ### 🔹 AIRBYTE - Database Migration (runs once to set up schema)
+  airbyte-bootloader:
+    image: airbyte/bootloader:0.50.48
+    container_name: airbyte-bootloader
+    depends_on:
+      airbyte-db:
+        condition: service_healthy
+    environment:
+      - DATABASE_HOST=airbyte-db
+      - DATABASE_PORT=5432
+      - DATABASE_USER=airbyte
+      - DATABASE_PASSWORD=airbyte
+      - DATABASE_DB=airbyte
+      - DATABASE_URL=jdbc:postgresql://airbyte-db:5432/airbyte
+      - AIRBYTE_VERSION=0.50.48
+      - RUN_DATABASE_MIGRATION_ON_STARTUP=true
+    restart: "no"
 
   ### 🔹 DBT DOCS - Site estático
   dbt-docs:
