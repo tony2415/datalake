@@ -2,21 +2,80 @@ version: 2
 
 models:
   - name: minio_buckets
-    description: "Lista de todos os buckets disponíveis no MinIO"
+    description: "📦 Catálogo de buckets do MinIO Data Lake - Documenta as zonas de dados disponíveis"
     columns:
       - name: bucket_name
         description: "Nome do bucket no MinIO"
-      - name: last_modified
-        description: "Data e hora da última modificação do bucket"
+        tests:
+          - not_null
+      - name: description
+        description: "Descrição da finalidade e conteúdo do bucket"
+      - name: data_zone
+        description: "Zona do data lake (Raw, Processed, Analytics)"
+      - name: documented_at
+        description: "Timestamp da documentação"
 
-  - name: minio_objects
-    description: "Lista de objetos em um bucket do MinIO"
+  - name: minio_data_catalog
+    description: "📊 Catálogo detalhado de dados no MinIO - Swagger dos datasets disponíveis"
     columns:
       - name: bucket_name
-        description: "Nome do bucket que contém o objeto"
-      - name: object_name
-        description: "Nome do objeto (caminho completo)"
-      - name: size
-        description: "Tamanho do objeto em bytes"
+        description: "Nome do bucket que contém os dados"
+        tests:
+          - not_null
+      - name: object_path
+        description: "Caminho/pasta do objeto dentro do bucket"
+      - name: file_format
+        description: "Formato dos arquivos (JSON, Parquet, Delta, etc.)"
+      - name: description
+        description: "Descrição detalhada do conteúdo e propósito dos dados"
+      - name: refresh_frequency
+        description: "Frequência de atualização dos dados"
+      - name: ingestion_tool
+        description: "Ferramenta utilizada para ingestão/processamento"
+      - name: documented_at
+        description: "Timestamp da documentação"
+
+  - name: dynamic_buckets
+    description: "🔄 Catálogo DINÂMICO de buckets - ATUALIZADO AUTOMATICAMENTE a cada 5min"
+    columns:
+      - name: bucket_name
+        description: "Nome do bucket (auto-detectado)"
+      - name: zone
+        description: "Zona do data lake"
+      - name: tier
+        description: "Tier de dados (bronze/silver/gold)"
+      - name: last_updated
+        description: "⏰ Última atualização automática"
+      - name: tier_display
+        description: "🎨 Exibição visual do tier com ícones"
+      - name: usage_recommendation
+        description: "💡 Recomendação de uso baseada no padrão"
+
+  - name: system_dashboard
+    description: "📈 Dashboard TEMPO REAL - Métricas do sistema atualizadas automaticamente"
+    columns:
+      - name: snapshot_time
+        description: "⏰ Timestamp do snapshot atual"
+      - name: system_name
+        description: "Nome do sistema de data lake"
+      - name: zone
+        description: "Zona monitorada"
+      - name: tier
+        description: "Tier da zona"
+      - name: health_icon
+        description: "🩺 Ícone de status de saúde do sistema"
+      - name: last_refresh
+        description: "🔄 Última atualização automática"
+      - name: refresh_interval
+        description: "⏱️ Intervalo de atualização (5 minutos)"
+
+sources:
+  - name: minio_raw
+    description: "🔗 Fonte de dados brutos do MinIO S3"
+    tables:
+      - name: customer_data
+        description: "Dados de clientes em formato JSON"
+      - name: sales_data  
+        description: "Dados de vendas em formato Parquet"
       - name: last_modified
         description: "Data e hora da última modificação do objeto"

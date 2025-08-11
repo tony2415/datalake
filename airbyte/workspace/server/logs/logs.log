@@ -39,3 +39,4 @@ Caused by: io.airbyte.db.check.DatabaseCheckException: Timeout while waiting for
 	at io.airbyte.server.DatabaseEventListener.onApplicationEvent(DatabaseEventListener.java:40) ~[io.airbyte-airbyte-server-0.50.48.jar:?]
 	... 15 more
 2025-08-11 22:55:24 [32mINFO[m i.m.r.Micronaut(lambda$start$2):98 - Startup completed in 11567ms. Server Running: http://0a3cd7c4427c:8001
+2025-08-11 23:06:44 [32mINFO[m i.m.r.Micronaut(lambda$start$2):98 - Startup completed in 10303ms. Server Running: http://ecb16c2a67c1:8001

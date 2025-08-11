@@ -1,0 +1,7 @@
+datalake_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '/tmp/minio_catalog.duckdb'
+      threads: 4

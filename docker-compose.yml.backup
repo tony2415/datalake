@@ -1,0 +1,207 @@
+version: '3.8'
+
+services:
+  ### 🔹 MINIO - Armazenamento S3
+  minio:
+    image: minio/minio:latest
+    container_name: minio
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"  # S3 API
+      - "9001:9001"  # Web UI
+    environment:
+      MINIO_ROOT_USER: admin
+      MINIO_ROOT_PASSWORD: admin123
+    volumes:
+      - minio-data:/data
+
+  ### 🔹 AIRBYTE - Ingestão
+  # Airbyte Web UI
+  airbyte-webapp:
+    image: airbyte/webapp:0.50.49
+    container_name: airbyte-webapp
+    depends_on:
+      - airbyte-server
+    ports:
+      - "8000:80"
+    environment:
+      - API_URL=http://airbyte-server:8001
+      - INTERNAL_API_HOST=airbyte-server:8001
+      - CONNECTOR_BUILDER_API_HOST=airbyte-server:8001
+      - KEYCLOAK_INTERNAL_HOST=airbyte-server:8001
+
+  ### 🔹 AIRBYTE - Server
+  airbyte-server:
+    image: airbyte/server:0.50.48
+    container_name: airbyte-server
+    depends_on:
+      airbyte-db:
+        condition: service_healthy
+      airbyte-bootloader:
+        condition: service_completed_successfully
+      temporal:
+        condition: service_started
+    ports:
+      - "8001:8001"
+    environment:
+      # Database Configuration
+      - DATABASE_URL=jdbc:postgresql://airbyte-db:5432/airbyte
+      - DATABASE_USER=airbyte
+      - DATABASE_PASSWORD=airbyte
+      - DATABASE_HOST=airbyte-db
+      - DATABASE_PORT=5432
+      - DATABASE_DB=airbyte
+
+      # Airbyte Configuration
+      - WORKSPACE_ROOT=/workspace
+      - CONFIG_ROOT=/config
+      - TRACKING_STRATEGY=logging
+      - LOG_LEVEL=INFO
+      - AIRBYTE_VERSION=0.50.48
+      - TEMPORAL_HOST=temporal:7233
+      - TEMPORAL_WORKFLOW_POLL_THREAD_COUNT=4
+      
+      # Flyway Configuration - Set to 0 to allow all migrations
+      - AIRBYTE_FLYWAY_CONFIGS_MINIMUM_MIGRATION_VERSION=0
+      - AIRBYTE_FLYWAY_JOBS_MINIMUM_MIGRATION_VERSION=0
+      - CONFIGS_DATABASE_INITIALIZATION_TIMEOUT_MS=600000
+      - JOBS_DATABASE_INITIALIZATION_TIMEOUT_MS=600000
+    volumes:
+      - airbyte-data:/data
+      - ./airbyte/workspace:/workspace
+      - ./airbyte/config:/config
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+      
+  ### 🔹 TEMPORAL - Orquestração de tarefas
+  temporal:
+    image: temporalio/auto-setup:1.20.2
+    container_name: temporal
+    depends_on:
+      airbyte-db:
+        condition: service_healthy
+    ports:
+      - "7233:7233"
+    environment:
+      DB: postgresql
+      DB_PORT: 5432
+      POSTGRES_USER: airbyte
+      POSTGRES_PWD: airbyte
+      POSTGRES_SEEDS: airbyte-db
+
+  # PostgreSQL Database for Airbyte
+  airbyte-db:
+    image: postgres:13-alpine
+    container_name: airbyte-db
+    environment:
+      - POSTGRES_USER=airbyte
+      - POSTGRES_PASSWORD=airbyte
+      - POSTGRES_DB=airbyte
+    volumes:
+      - airbyte-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airbyte -d airbyte"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  ### 🔹 AIRBYTE - Database Migration (runs once to set up schema)
+  airbyte-bootloader:
+    image: airbyte/bootloader:0.50.48
+    container_name: airbyte-bootloader
+    depends_on:
+      airbyte-db:
+        condition: service_healthy
+    environment:
+      - DATABASE_HOST=airbyte-db
+      - DATABASE_PORT=5432
+      - DATABASE_USER=airbyte
+      - DATABASE_PASSWORD=airbyte
+      - DATABASE_DB=airbyte
+      - DATABASE_URL=jdbc:postgresql://airbyte-db:5432/airbyte
+      - AIRBYTE_VERSION=0.50.48
+      - RUN_DATABASE_MIGRATION_ON_STARTUP=true
+    restart: "no"
+
+  ### 🔹 DBT DOCS - Documentação do Data Lake MinIO com Auto-Refresh
+  dbt-docs:
+    image: python:3.9-slim
+    container_name: dbt-docs
+    depends_on:
+      - minio
+    environment:
+      - DBT_PROFILES_DIR=/usr/app
+      - REFRESH_INTERVAL=300  # Atualizar a cada 5 minutos
+    command: 
+      - /bin/bash
+      - -c
+      - |
+        echo "🚀 Iniciando DBT Docs Auto-Refresh para MinIO..." &&
+        
+        # Instalar dependências do sistema + inotify para watch
+        apt-get update && apt-get install -y git curl inotify-tools --no-install-recommends &&
+        rm -rf /var/lib/apt/lists/* &&
+        
+        pip install --no-cache-dir dbt-core dbt-duckdb &&
+        echo "⏳ Aguardando MinIO ficar disponível..." &&
+        
+        # Aguardar MinIO com timeout
+        timeout=60 && elapsed=0 &&
+        while [ $$elapsed -lt $$timeout ]; do
+          if curl -f -s http://minio:9000/minio/health/live > /dev/null 2>&1; then
+            echo "✅ MinIO disponível!"
+            break
+          fi
+          sleep 5
+          elapsed=$$((elapsed + 5))
+          echo "Esperando MinIO... ($${elapsed}s/$${timeout}s)"
+        done &&
+        
+        cd /usr/app &&
+        
+        # Função para gerar documentação
+        generate_docs() {
+          echo "� [$(date)] Atualizando documentação..." &&
+          dbt deps > /dev/null 2>&1 &&
+          dbt compile > /dev/null 2>&1 &&
+          dbt docs generate > /dev/null 2>&1 &&
+          echo "✅ [$(date)] Documentação atualizada!"
+        } &&
+        
+        echo "📦 Instalação inicial..." &&
+        dbt deps &&
+        echo "🔍 Testando conexão..." &&
+        dbt debug &&
+        echo "⚙️ Primeira compilação..." &&
+        dbt compile &&
+        echo "📚 Gerando documentação inicial..." &&
+        dbt docs generate &&
+        
+        # Iniciar watcher em background
+        echo "🔄 Iniciando auto-refresh a cada $${REFRESH_INTERVAL}s..." &&
+        (
+          while true; do
+            sleep $${REFRESH_INTERVAL}
+            generate_docs
+          done
+        ) &
+        
+        echo "🌐 Servidor de documentação ativo em http://localhost:8080" &&
+        echo "📡 Auto-refresh: A cada $${REFRESH_INTERVAL}s a documentação será atualizada automaticamente" &&
+        dbt docs serve --host 0.0.0.0 --port 8080 --no-browser
+    volumes:
+      - ./dbt:/usr/app
+    working_dir: /usr/app
+    ports:
+      - "8080:8080"
+    restart: "no"  # Evitar restart automático durante debug
+
+volumes:
+  minio-data:
+  airbyte-data:
+  airbyte-db-data:

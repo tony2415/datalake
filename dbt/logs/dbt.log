@@ -138,3 +138,1615 @@ connection to server at "localhost" (::1), port 5432 failed: Cannot assign reque
 20:38:59.655412 [info ] [MainThread]: Installing version 1.3.0
 20:39:04.988475 [info ] [MainThread]:   Installed from version 1.3.0
 20:39:04.990166 [info ] [MainThread]:   Up to date!
+[0m23:14:40.793733 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f662139ca90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66202e91f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66202e9100>]}
+
+
+============================== 23:14:40.802099 | 9d20c7af-ec41-417c-9533-b39595944365 ==============================
+[0m23:14:40.802099 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:14:40.804363 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/usr/app/logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt deps', 'send_anonymous_usage_stats': 'True'}
+[0m23:14:40.939868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9d20c7af-ec41-417c-9533-b39595944365', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6621236d90>]}
+[0m23:14:40.957789 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-q1u4ar43'
+[0m23:14:40.960151 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:14:41.211943 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:14:41.214126 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:14:41.595491 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:14:41.603425 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:14:41.740364 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:14:41.744918 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:14:41.871455 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:14:41.897284 [info ] [MainThread]: Updating lock file in file path: /usr/app/package-lock.yml
+[0m23:14:43.114569 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-z128clbb'
+[0m23:14:43.123048 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:14:47.661833 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:14:47.664571 [info ] [MainThread]: Up to date!
+[0m23:14:47.666514 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '9d20c7af-ec41-417c-9533-b39595944365', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6620202970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66200d4eb0>]}
+[0m23:14:47.667972 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:14:49.994475 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:14:49.996517 [info ] [MainThread]: Up to date!
+[0m23:14:49.997992 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '9d20c7af-ec41-417c-9533-b39595944365', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66202e98b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66211fd100>]}
+[0m23:14:49.999355 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:14:55.761553 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:14:55.763317 [info ] [MainThread]: Up to date!
+[0m23:14:55.764750 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '9d20c7af-ec41-417c-9533-b39595944365', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6620202970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6620175370>]}
+[0m23:14:55.767566 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 15.096874, "process_in_blocks": "0", "process_kernel_time": 0.518209, "process_mem_max_rss": "99124", "process_out_blocks": "2240", "process_user_time": 1.68898}
+[0m23:14:55.769564 [debug] [MainThread]: Command `dbt deps` succeeded at 23:14:55.769379 after 15.10 seconds
+[0m23:14:55.770802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f662139ca90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f66215d2bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6620b58b80>]}
+[0m23:14:55.771949 [debug] [MainThread]: Flushing usage events
+[0m23:14:56.586487 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:14:58.049117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f704b7eb6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f704a766220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f704a7661c0>]}
+
+
+============================== 23:14:58.054081 | 2a5800fd-fac2-4484-9648-53fc9fdd5e24 ==============================
+[0m23:14:58.054081 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:14:58.055703 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:14:58.066450 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:14:58.068793 [info ] [MainThread]: python version: 3.9.23
+[0m23:14:58.070656 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:14:58.071943 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:14:58.186829 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:14:58.189566 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:14:58.191682 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:14:58.195148 [info ] [MainThread]: adapter type: duckdb
+[0m23:14:58.196859 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:14:58.322027 [info ] [MainThread]: Configuration:
+[0m23:14:58.325265 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:14:58.327420 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:14:58.329248 [info ] [MainThread]: Required dependencies:
+[0m23:14:58.331270 [debug] [MainThread]: Executing "git --help"
+[0m23:14:58.335607 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:14:58.337176 [info ] [MainThread]: Connection:
+[0m23:14:58.338512 [info ] [MainThread]:   database: minio_catalog
+[0m23:14:58.339503 [info ] [MainThread]:   schema: main
+[0m23:14:58.340442 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:14:58.341489 [info ] [MainThread]:   config_options: None
+[0m23:14:58.342918 [info ] [MainThread]:   extensions: None
+[0m23:14:58.343922 [info ] [MainThread]:   settings: {}
+[0m23:14:58.344824 [info ] [MainThread]:   external_root: .
+[0m23:14:58.345703 [info ] [MainThread]:   use_credential_provider: None
+[0m23:14:58.346691 [info ] [MainThread]:   attach: None
+[0m23:14:58.347409 [info ] [MainThread]:   filesystems: None
+[0m23:14:58.348751 [info ] [MainThread]:   remote: None
+[0m23:14:58.350601 [info ] [MainThread]:   plugins: None
+[0m23:14:58.351665 [info ] [MainThread]:   disable_transactions: False
+[0m23:14:58.353202 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:14:58.410652 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:14:58.435868 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:14:58.438092 [debug] [MainThread]: On debug: select 1 as id
+[0m23:14:58.440366 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:14:58.458154 [debug] [MainThread]: SQL status: OK in 0.018 seconds
+[0m23:14:58.461553 [debug] [MainThread]: On debug: Close
+[0m23:14:58.464553 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:14:58.466836 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:14:58.469094 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:14:58.472019 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5250063, "process_in_blocks": "0", "process_kernel_time": 0.099645, "process_mem_max_rss": "140568", "process_out_blocks": "40", "process_user_time": 1.454817}
+[0m23:14:58.474237 [debug] [MainThread]: Command `dbt debug` failed at 23:14:58.473935 after 0.53 seconds
+[0m23:14:58.476073 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:14:58.478084 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f704b7eb6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f70467b0310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f70470e6790>]}
+[0m23:14:58.479628 [debug] [MainThread]: Flushing usage events
+[0m23:14:59.100001 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:15:32.030726 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f86945af730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f869352a190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f869352a130>]}
+
+
+============================== 23:15:32.035202 | d5586173-638e-42cd-bc0d-fb0496f8ced5 ==============================
+[0m23:15:32.035202 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:15:32.036837 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt deps', 'send_anonymous_usage_stats': 'True'}
+[0m23:15:32.175067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd5586173-638e-42cd-bc0d-fb0496f8ced5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f869352a1f0>]}
+[0m23:15:33.401601 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-wbik959u'
+[0m23:15:33.403441 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:15:33.526595 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:15:33.528889 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:15:33.653342 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:15:33.658211 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:15:33.927977 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:15:33.932209 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:15:34.075687 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:15:34.081680 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:15:38.285473 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:15:38.286945 [info ] [MainThread]: Up to date!
+[0m23:15:38.288095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'd5586173-638e-42cd-bc0d-fb0496f8ced5', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693442790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693327520>]}
+[0m23:15:38.289665 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:15:40.439889 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:15:40.442011 [info ] [MainThread]: Up to date!
+[0m23:15:40.443656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'd5586173-638e-42cd-bc0d-fb0496f8ced5', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693442790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693327730>]}
+[0m23:15:40.445098 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:15:46.717952 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:15:46.719660 [info ] [MainThread]: Up to date!
+[0m23:15:46.721259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'd5586173-638e-42cd-bc0d-fb0496f8ced5', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693442790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8693327ac0>]}
+[0m23:15:46.723871 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.794447, "process_in_blocks": "0", "process_kernel_time": 0.522878, "process_mem_max_rss": "98860", "process_out_blocks": "896", "process_user_time": 1.649077}
+[0m23:15:46.725362 [debug] [MainThread]: Command `dbt deps` succeeded at 23:15:46.725214 after 14.80 seconds
+[0m23:15:46.726545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f86945af730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f869444fee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f869448b640>]}
+[0m23:15:46.727727 [debug] [MainThread]: Flushing usage events
+[0m23:15:47.169909 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:15:48.639622 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd826a0b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd825985190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd825985130>]}
+
+
+============================== 23:15:48.644710 | e0ea37fd-d88a-436d-94b6-b2069bb10742 ==============================
+[0m23:15:48.644710 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:15:48.646847 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:15:48.658447 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:15:48.660787 [info ] [MainThread]: python version: 3.9.23
+[0m23:15:48.663098 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:15:48.664706 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:15:48.786901 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:15:48.789019 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:15:48.791896 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:15:48.795272 [info ] [MainThread]: adapter type: duckdb
+[0m23:15:48.797254 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:15:48.931820 [info ] [MainThread]: Configuration:
+[0m23:15:48.935179 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:15:48.937920 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:15:48.939571 [info ] [MainThread]: Required dependencies:
+[0m23:15:48.941309 [debug] [MainThread]: Executing "git --help"
+[0m23:15:48.945669 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:15:48.947781 [info ] [MainThread]: Connection:
+[0m23:15:48.948954 [info ] [MainThread]:   database: minio_catalog
+[0m23:15:48.950251 [info ] [MainThread]:   schema: main
+[0m23:15:48.951481 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:15:48.952544 [info ] [MainThread]:   config_options: None
+[0m23:15:48.953514 [info ] [MainThread]:   extensions: None
+[0m23:15:48.954916 [info ] [MainThread]:   settings: {}
+[0m23:15:48.956150 [info ] [MainThread]:   external_root: .
+[0m23:15:48.957189 [info ] [MainThread]:   use_credential_provider: None
+[0m23:15:48.958365 [info ] [MainThread]:   attach: None
+[0m23:15:48.959327 [info ] [MainThread]:   filesystems: None
+[0m23:15:48.960327 [info ] [MainThread]:   remote: None
+[0m23:15:48.961396 [info ] [MainThread]:   plugins: None
+[0m23:15:48.963286 [info ] [MainThread]:   disable_transactions: False
+[0m23:15:48.964610 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:15:49.018618 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:15:49.042650 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:15:49.046140 [debug] [MainThread]: On debug: select 1 as id
+[0m23:15:49.049030 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:15:49.061616 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m23:15:49.064168 [debug] [MainThread]: On debug: Close
+[0m23:15:49.067071 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:15:49.069086 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:15:49.071082 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:15:49.073477 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5375895, "process_in_blocks": "0", "process_kernel_time": 0.100387, "process_mem_max_rss": "140532", "process_out_blocks": "0", "process_user_time": 1.475692}
+[0m23:15:49.075449 [debug] [MainThread]: Command `dbt debug` failed at 23:15:49.075255 after 0.54 seconds
+[0m23:15:49.077996 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:15:49.080205 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd826a0b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd8222272e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd8222806d0>]}
+[0m23:15:49.083008 [debug] [MainThread]: Flushing usage events
+[0m23:15:49.888870 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:16:22.994851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b305b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1fd5190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1fd5130>]}
+
+
+============================== 23:16:23.000622 | 680ae9fb-fe7c-4646-94d5-0526627243d4 ==============================
+[0m23:16:23.000622 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:16:23.002974 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': '/usr/app/logs', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt deps', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:16:23.141680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '680ae9fb-fe7c-4646-94d5-0526627243d4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1fd5250>]}
+[0m23:16:24.393981 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-y6bgpzk_'
+[0m23:16:24.395918 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:16:24.661918 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:16:24.664136 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:16:24.928085 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:16:24.932915 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:16:25.063691 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:16:25.067911 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:16:25.191542 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:16:25.198452 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:16:29.602619 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:16:29.604185 [info ] [MainThread]: Up to date!
+[0m23:16:29.605525 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '680ae9fb-fe7c-4646-94d5-0526627243d4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b2f3c640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1f31760>]}
+[0m23:16:29.606688 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:16:31.536339 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:16:31.538391 [info ] [MainThread]: Up to date!
+[0m23:16:31.539818 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '680ae9fb-fe7c-4646-94d5-0526627243d4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b2f3c640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1dd1f70>]}
+[0m23:16:31.541291 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:16:38.099645 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:16:38.101775 [info ] [MainThread]: Up to date!
+[0m23:16:38.103168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '680ae9fb-fe7c-4646-94d5-0526627243d4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b2f3c640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1dd1310>]}
+[0m23:16:38.105569 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 15.225077, "process_in_blocks": "0", "process_kernel_time": 0.435764, "process_mem_max_rss": "98576", "process_out_blocks": "896", "process_user_time": 1.722788}
+[0m23:16:38.107625 [debug] [MainThread]: Command `dbt deps` succeeded at 23:16:38.107404 after 15.23 seconds
+[0m23:16:38.108860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b305b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b2efbee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f96b1fd51f0>]}
+[0m23:16:38.110207 [debug] [MainThread]: Flushing usage events
+[0m23:16:38.707996 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:16:40.372745 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8ee68700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8dde2190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8dde2130>]}
+
+
+============================== 23:16:40.377534 | b767b77b-779b-4903-9f92-510b63ed0a9d ==============================
+[0m23:16:40.377534 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:16:40.379284 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:16:40.390533 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:16:40.393013 [info ] [MainThread]: python version: 3.9.23
+[0m23:16:40.395184 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:16:40.397272 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:16:40.508313 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:16:40.512106 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:16:40.514689 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:16:40.517818 [info ] [MainThread]: adapter type: duckdb
+[0m23:16:40.519778 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:16:40.646165 [info ] [MainThread]: Configuration:
+[0m23:16:40.649027 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:16:40.650682 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:16:40.652316 [info ] [MainThread]: Required dependencies:
+[0m23:16:40.653864 [debug] [MainThread]: Executing "git --help"
+[0m23:16:40.659165 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:16:40.661148 [info ] [MainThread]: Connection:
+[0m23:16:40.663203 [info ] [MainThread]:   database: minio_catalog
+[0m23:16:40.664646 [info ] [MainThread]:   schema: main
+[0m23:16:40.665685 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:16:40.667155 [info ] [MainThread]:   config_options: None
+[0m23:16:40.668463 [info ] [MainThread]:   extensions: None
+[0m23:16:40.669678 [info ] [MainThread]:   settings: {}
+[0m23:16:40.670757 [info ] [MainThread]:   external_root: .
+[0m23:16:40.671889 [info ] [MainThread]:   use_credential_provider: None
+[0m23:16:40.672869 [info ] [MainThread]:   attach: None
+[0m23:16:40.674467 [info ] [MainThread]:   filesystems: None
+[0m23:16:40.676025 [info ] [MainThread]:   remote: None
+[0m23:16:40.677039 [info ] [MainThread]:   plugins: None
+[0m23:16:40.677995 [info ] [MainThread]:   disable_transactions: False
+[0m23:16:40.679175 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:16:40.734814 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:16:40.759325 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:16:40.762480 [debug] [MainThread]: On debug: select 1 as id
+[0m23:16:40.764767 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:16:40.776887 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m23:16:40.779942 [debug] [MainThread]: On debug: Close
+[0m23:16:40.782975 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:16:40.785559 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:16:40.787714 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:16:40.790815 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5152579, "process_in_blocks": "0", "process_kernel_time": 0.06051, "process_mem_max_rss": "140636", "process_out_blocks": "0", "process_user_time": 1.653945}
+[0m23:16:40.793142 [debug] [MainThread]: Command `dbt debug` failed at 23:16:40.792925 after 0.52 seconds
+[0m23:16:40.795437 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:16:40.797438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8ee68700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8a68a910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7d8ed11b80>]}
+[0m23:16:40.799396 [debug] [MainThread]: Flushing usage events
+[0m23:16:41.429262 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:17:14.460756 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7306dfb6d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305d76190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305d76130>]}
+
+
+============================== 23:17:14.465206 | 7be0f487-1bf7-4571-9b7b-6f73158827a9 ==============================
+[0m23:17:14.465206 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:17:14.466570 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt deps', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:17:14.593542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7be0f487-1bf7-4571-9b7b-6f73158827a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305e0f070>]}
+[0m23:17:15.574804 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-l_kel2e3'
+[0m23:17:15.576195 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:17:15.708587 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:17:15.710550 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:17:15.833233 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:17:15.837781 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:17:15.967260 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:17:15.971447 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:17:16.095479 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:17:16.101692 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:17:20.464475 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:17:20.466356 [info ] [MainThread]: Up to date!
+[0m23:17:20.467701 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7be0f487-1bf7-4571-9b7b-6f73158827a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305cdd6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305b72e50>]}
+[0m23:17:20.468863 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:17:22.438205 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:17:22.440109 [info ] [MainThread]: Up to date!
+[0m23:17:22.441616 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7be0f487-1bf7-4571-9b7b-6f73158827a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305cdd6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305b72a00>]}
+[0m23:17:22.442860 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:17:29.040355 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:17:29.042918 [info ] [MainThread]: Up to date!
+[0m23:17:29.044597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '7be0f487-1bf7-4571-9b7b-6f73158827a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305cdd6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7305b72910>]}
+[0m23:17:29.046857 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.687705, "process_in_blocks": "0", "process_kernel_time": 0.472867, "process_mem_max_rss": "98524", "process_out_blocks": "896", "process_user_time": 1.710371}
+[0m23:17:29.049062 [debug] [MainThread]: Command `dbt deps` succeeded at 23:17:29.048831 after 14.69 seconds
+[0m23:17:29.050576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7306dfb6d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7306cadeb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7306bc16a0>]}
+[0m23:17:29.051951 [debug] [MainThread]: Flushing usage events
+[0m23:17:29.816209 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:17:31.368115 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45f3523760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45f249d1c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45f249d160>]}
+
+
+============================== 23:17:31.373628 | 414e2554-6e28-444d-98a2-fddf38faf3c4 ==============================
+[0m23:17:31.373628 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:17:31.375832 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': '/usr/app/logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:17:31.388136 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:17:31.390447 [info ] [MainThread]: python version: 3.9.23
+[0m23:17:31.392605 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:17:31.394832 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:17:31.516709 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:17:31.519582 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:17:31.522968 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:17:31.527051 [info ] [MainThread]: adapter type: duckdb
+[0m23:17:31.530069 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:17:31.660199 [info ] [MainThread]: Configuration:
+[0m23:17:31.663615 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:17:31.665600 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:17:31.667280 [info ] [MainThread]: Required dependencies:
+[0m23:17:31.669008 [debug] [MainThread]: Executing "git --help"
+[0m23:17:31.674403 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:17:31.675973 [info ] [MainThread]: Connection:
+[0m23:17:31.677014 [info ] [MainThread]:   database: minio_catalog
+[0m23:17:31.677930 [info ] [MainThread]:   schema: main
+[0m23:17:31.679267 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:17:31.680509 [info ] [MainThread]:   config_options: None
+[0m23:17:31.681717 [info ] [MainThread]:   extensions: None
+[0m23:17:31.682654 [info ] [MainThread]:   settings: {}
+[0m23:17:31.684356 [info ] [MainThread]:   external_root: .
+[0m23:17:31.685964 [info ] [MainThread]:   use_credential_provider: None
+[0m23:17:31.687654 [info ] [MainThread]:   attach: None
+[0m23:17:31.688874 [info ] [MainThread]:   filesystems: None
+[0m23:17:31.690242 [info ] [MainThread]:   remote: None
+[0m23:17:31.691631 [info ] [MainThread]:   plugins: None
+[0m23:17:31.693170 [info ] [MainThread]:   disable_transactions: False
+[0m23:17:31.695246 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:17:31.759617 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:17:31.793019 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:17:31.795532 [debug] [MainThread]: On debug: select 1 as id
+[0m23:17:31.797707 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:17:31.812918 [debug] [MainThread]: SQL status: OK in 0.015 seconds
+[0m23:17:31.815435 [debug] [MainThread]: On debug: Close
+[0m23:17:31.817643 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:17:31.819673 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:17:31.821519 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:17:31.824207 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.56778955, "process_in_blocks": "0", "process_kernel_time": 0.089361, "process_mem_max_rss": "140560", "process_out_blocks": "0", "process_user_time": 1.558866}
+[0m23:17:31.826781 [debug] [MainThread]: Command `dbt debug` failed at 23:17:31.826462 after 0.57 seconds
+[0m23:17:31.828480 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:17:31.830297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45f3523760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45f249d100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f45ee58bfd0>]}
+[0m23:17:31.832269 [debug] [MainThread]: Flushing usage events
+[0m23:17:32.466002 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:18:05.468229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb234b6c730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb233ae7190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb233ae7130>]}
+
+
+============================== 23:18:05.474878 | 52362096-5e33-4b36-8e04-d8056abf2315 ==============================
+[0m23:18:05.474878 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:18:05.476988 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/usr/app/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt deps', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:18:05.627281 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '52362096-5e33-4b36-8e04-d8056abf2315', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb233ae71f0>]}
+[0m23:18:07.019617 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-99vvzgo6'
+[0m23:18:07.022184 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:18:07.281880 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:18:07.284544 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:18:07.555564 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:18:07.559959 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:18:07.681966 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:18:07.686360 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:18:07.811405 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:18:07.818080 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:18:12.046104 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:18:12.048137 [info ] [MainThread]: Up to date!
+[0m23:18:12.049614 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '52362096-5e33-4b36-8e04-d8056abf2315', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2339ff790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2338e3520>]}
+[0m23:18:12.050878 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:18:13.913156 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:18:13.914873 [info ] [MainThread]: Up to date!
+[0m23:18:13.916531 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '52362096-5e33-4b36-8e04-d8056abf2315', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2339ff790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2338e36d0>]}
+[0m23:18:13.917959 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:18:20.041854 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:18:20.043207 [info ] [MainThread]: Up to date!
+[0m23:18:20.045775 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '52362096-5e33-4b36-8e04-d8056abf2315', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2339ff790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb2338e3ac0>]}
+[0m23:18:20.048925 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.687792, "process_in_blocks": "0", "process_kernel_time": 0.449124, "process_mem_max_rss": "98752", "process_out_blocks": "896", "process_user_time": 1.767206}
+[0m23:18:20.050602 [debug] [MainThread]: Command `dbt deps` succeeded at 23:18:20.050414 after 14.69 seconds
+[0m23:18:20.051715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb234b6c730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb234a0cee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb234a4d640>]}
+[0m23:18:20.053091 [debug] [MainThread]: Flushing usage events
+[0m23:18:20.602467 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:18:22.396463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0e9ca6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0d945220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0d9451c0>]}
+
+
+============================== 23:18:22.401995 | 2f005814-98f8-4055-9db7-58f386082cdf ==============================
+[0m23:18:22.401995 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:18:22.404224 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': '/usr/app/logs', 'fail_fast': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:18:22.416737 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:18:22.418596 [info ] [MainThread]: python version: 3.9.23
+[0m23:18:22.420296 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:18:22.421942 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:18:22.544011 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:18:22.546282 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:18:22.548439 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:18:22.551411 [info ] [MainThread]: adapter type: duckdb
+[0m23:18:22.553894 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:18:22.686904 [info ] [MainThread]: Configuration:
+[0m23:18:22.689552 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:18:22.691321 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:18:22.692906 [info ] [MainThread]: Required dependencies:
+[0m23:18:22.695354 [debug] [MainThread]: Executing "git --help"
+[0m23:18:22.702000 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:18:22.705076 [info ] [MainThread]: Connection:
+[0m23:18:22.706933 [info ] [MainThread]:   database: minio_catalog
+[0m23:18:22.708903 [info ] [MainThread]:   schema: main
+[0m23:18:22.711242 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:18:22.713022 [info ] [MainThread]:   config_options: None
+[0m23:18:22.715078 [info ] [MainThread]:   extensions: None
+[0m23:18:22.716667 [info ] [MainThread]:   settings: {}
+[0m23:18:22.718466 [info ] [MainThread]:   external_root: .
+[0m23:18:22.720227 [info ] [MainThread]:   use_credential_provider: None
+[0m23:18:22.722097 [info ] [MainThread]:   attach: None
+[0m23:18:22.723987 [info ] [MainThread]:   filesystems: None
+[0m23:18:22.725545 [info ] [MainThread]:   remote: None
+[0m23:18:22.727151 [info ] [MainThread]:   plugins: None
+[0m23:18:22.729136 [info ] [MainThread]:   disable_transactions: False
+[0m23:18:22.731584 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:18:22.791550 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:18:22.816094 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:18:22.819208 [debug] [MainThread]: On debug: select 1 as id
+[0m23:18:22.822737 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:18:22.841204 [debug] [MainThread]: SQL status: OK in 0.018 seconds
+[0m23:18:22.844065 [debug] [MainThread]: On debug: Close
+[0m23:18:22.846736 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:18:22.848656 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:18:22.850277 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:18:22.852762 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5514134, "process_in_blocks": "0", "process_kernel_time": 0.11996, "process_mem_max_rss": "140176", "process_out_blocks": "0", "process_user_time": 1.74943}
+[0m23:18:22.855153 [debug] [MainThread]: Command `dbt debug` failed at 23:18:22.854994 after 0.55 seconds
+[0m23:18:22.857109 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:18:22.859314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0e9ca6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0d945160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4f0d9e1220>]}
+[0m23:18:22.861658 [debug] [MainThread]: Flushing usage events
+[0m23:18:23.485312 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:18:56.412240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c368c730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c2606190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c2606130>]}
+
+
+============================== 23:18:56.419254 | c8080cf3-7801-46f3-9f21-1ee64fe72dcd ==============================
+[0m23:18:56.419254 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:18:56.422283 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'debug': 'False', 'log_path': '/usr/app/logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt deps', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:18:56.560853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c8080cf3-7801-46f3-9f21-1ee64fe72dcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c26061f0>]}
+[0m23:18:57.553619 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-vodx8y6_'
+[0m23:18:57.554994 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:18:57.754983 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:18:57.757847 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:18:57.882057 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:18:57.887518 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:18:58.006393 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:18:58.010411 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:18:58.133847 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:18:58.140171 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:19:01.785557 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:19:01.787663 [info ] [MainThread]: Up to date!
+[0m23:19:01.789866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'c8080cf3-7801-46f3-9f21-1ee64fe72dcd', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c251f790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c2402520>]}
+[0m23:19:01.791733 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:19:03.404333 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:19:03.405507 [info ] [MainThread]: Up to date!
+[0m23:19:03.406552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'c8080cf3-7801-46f3-9f21-1ee64fe72dcd', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c251f790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c24026d0>]}
+[0m23:19:03.407709 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:19:08.511346 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:19:08.512857 [info ] [MainThread]: Up to date!
+[0m23:19:08.514151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'c8080cf3-7801-46f3-9f21-1ee64fe72dcd', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c251f790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c2402ac0>]}
+[0m23:19:08.516239 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 12.214051, "process_in_blocks": "0", "process_kernel_time": 0.367651, "process_mem_max_rss": "98752", "process_out_blocks": "896", "process_user_time": 1.440797}
+[0m23:19:08.518330 [debug] [MainThread]: Command `dbt deps` succeeded at 23:19:08.517872 after 12.22 seconds
+[0m23:19:08.519868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c368c730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c352cee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f00c356c640>]}
+[0m23:19:08.521691 [debug] [MainThread]: Flushing usage events
+[0m23:19:09.129507 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:19:10.542370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff502244670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5011be190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff5011be130>]}
+
+
+============================== 23:19:10.547302 | 72f7ce27-f2d0-4783-a6c3-65b10b845cf2 ==============================
+[0m23:19:10.547302 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:19:10.549184 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:19:10.559629 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:19:10.561502 [info ] [MainThread]: python version: 3.9.23
+[0m23:19:10.563027 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:19:10.564441 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:19:10.673852 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:19:10.676856 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:19:10.678616 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:19:10.681485 [info ] [MainThread]: adapter type: duckdb
+[0m23:19:10.682669 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:19:10.808806 [info ] [MainThread]: Configuration:
+[0m23:19:10.810653 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:19:10.812047 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:19:10.813110 [info ] [MainThread]: Required dependencies:
+[0m23:19:10.814553 [debug] [MainThread]: Executing "git --help"
+[0m23:19:10.819385 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:19:10.821089 [info ] [MainThread]: Connection:
+[0m23:19:10.822435 [info ] [MainThread]:   database: minio_catalog
+[0m23:19:10.824308 [info ] [MainThread]:   schema: main
+[0m23:19:10.825753 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:19:10.826764 [info ] [MainThread]:   config_options: None
+[0m23:19:10.827731 [info ] [MainThread]:   extensions: None
+[0m23:19:10.828689 [info ] [MainThread]:   settings: {}
+[0m23:19:10.829727 [info ] [MainThread]:   external_root: .
+[0m23:19:10.830966 [info ] [MainThread]:   use_credential_provider: None
+[0m23:19:10.832525 [info ] [MainThread]:   attach: None
+[0m23:19:10.833706 [info ] [MainThread]:   filesystems: None
+[0m23:19:10.835162 [info ] [MainThread]:   remote: None
+[0m23:19:10.836288 [info ] [MainThread]:   plugins: None
+[0m23:19:10.838065 [info ] [MainThread]:   disable_transactions: False
+[0m23:19:10.839802 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:19:10.892980 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:19:10.917087 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:19:10.919886 [debug] [MainThread]: On debug: select 1 as id
+[0m23:19:10.922505 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:19:10.934837 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m23:19:10.938312 [debug] [MainThread]: On debug: Close
+[0m23:19:10.940704 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:19:10.943101 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:19:10.945427 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:19:10.948291 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5114786, "process_in_blocks": "0", "process_kernel_time": 0.098653, "process_mem_max_rss": "140572", "process_out_blocks": "0", "process_user_time": 1.420603}
+[0m23:19:10.951040 [debug] [MainThread]: Command `dbt debug` failed at 23:19:10.950906 after 0.51 seconds
+[0m23:19:10.953381 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:19:10.955668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff502244670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff501215280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff4fdb1acd0>]}
+[0m23:19:10.958092 [debug] [MainThread]: Flushing usage events
+[0m23:19:11.570767 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:19:44.558871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb7aa5790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb6a20160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb6a20100>]}
+
+
+============================== 23:19:44.564185 | 29342357-dfa4-45e3-9487-7c0c702a45a9 ==============================
+[0m23:19:44.564185 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:19:44.566934 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': '/usr/app/logs', 'fail_fast': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt deps', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:19:44.709195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '29342357-dfa4-45e3-9487-7c0c702a45a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb6a20970>]}
+[0m23:19:45.968850 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-o5gf257c'
+[0m23:19:45.970810 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:19:46.233629 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:19:46.237033 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:19:46.524729 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:19:46.529902 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:19:46.653330 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:19:46.657750 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:19:46.780093 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:19:46.785946 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:19:51.441103 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:19:51.442756 [info ] [MainThread]: Up to date!
+[0m23:19:51.443990 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '29342357-dfa4-45e3-9487-7c0c702a45a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb794ec70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb681b970>]}
+[0m23:19:51.445637 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:19:53.395451 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:19:53.397071 [info ] [MainThread]: Up to date!
+[0m23:19:53.399052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '29342357-dfa4-45e3-9487-7c0c702a45a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb794ec70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb681ba30>]}
+[0m23:19:53.400599 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:19:59.082112 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:19:59.083687 [info ] [MainThread]: Up to date!
+[0m23:19:59.084997 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '29342357-dfa4-45e3-9487-7c0c702a45a9', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb794ec70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb681baf0>]}
+[0m23:19:59.087122 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.639392, "process_in_blocks": "0", "process_kernel_time": 0.451523, "process_mem_max_rss": "98328", "process_out_blocks": "896", "process_user_time": 1.680086}
+[0m23:19:59.088508 [debug] [MainThread]: Command `dbt deps` succeeded at 23:19:59.088373 after 14.64 seconds
+[0m23:19:59.089571 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb7aa5790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb6a67400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fecb8cf76d0>]}
+[0m23:19:59.090595 [debug] [MainThread]: Flushing usage events
+[0m23:19:59.637062 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:20:01.144398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237c0fd760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237b0771c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237b077160>]}
+
+
+============================== 23:20:01.149756 | c5191d4a-cfe4-4d7a-b33a-8809914d3f69 ==============================
+[0m23:20:01.149756 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:20:01.152163 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:20:01.165571 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:20:01.168779 [info ] [MainThread]: python version: 3.9.23
+[0m23:20:01.171371 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:20:01.173138 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:20:01.297891 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:20:01.300754 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:20:01.303317 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:20:01.306628 [info ] [MainThread]: adapter type: duckdb
+[0m23:20:01.308123 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:20:01.433488 [info ] [MainThread]: Configuration:
+[0m23:20:01.436455 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:20:01.439091 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:20:01.442137 [info ] [MainThread]: Required dependencies:
+[0m23:20:01.444351 [debug] [MainThread]: Executing "git --help"
+[0m23:20:01.449852 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:20:01.452353 [info ] [MainThread]: Connection:
+[0m23:20:01.454560 [info ] [MainThread]:   database: minio_catalog
+[0m23:20:01.456217 [info ] [MainThread]:   schema: main
+[0m23:20:01.457856 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:20:01.459130 [info ] [MainThread]:   config_options: None
+[0m23:20:01.460832 [info ] [MainThread]:   extensions: None
+[0m23:20:01.462268 [info ] [MainThread]:   settings: {}
+[0m23:20:01.463296 [info ] [MainThread]:   external_root: .
+[0m23:20:01.464385 [info ] [MainThread]:   use_credential_provider: None
+[0m23:20:01.465311 [info ] [MainThread]:   attach: None
+[0m23:20:01.466222 [info ] [MainThread]:   filesystems: None
+[0m23:20:01.467372 [info ] [MainThread]:   remote: None
+[0m23:20:01.468717 [info ] [MainThread]:   plugins: None
+[0m23:20:01.469733 [info ] [MainThread]:   disable_transactions: False
+[0m23:20:01.470861 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:20:01.526271 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:20:01.551179 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:20:01.554311 [debug] [MainThread]: On debug: select 1 as id
+[0m23:20:01.557064 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:20:01.569121 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m23:20:01.572224 [debug] [MainThread]: On debug: Close
+[0m23:20:01.575245 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:20:01.578405 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:20:01.580327 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:20:01.583042 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.55079573, "process_in_blocks": "0", "process_kernel_time": 0.079963, "process_mem_max_rss": "141120", "process_out_blocks": "0", "process_user_time": 1.529309}
+[0m23:20:01.585507 [debug] [MainThread]: Command `dbt debug` failed at 23:20:01.585267 after 0.55 seconds
+[0m23:20:01.587556 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:20:01.589954 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237c0fd760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237b077100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f237718afd0>]}
+[0m23:20:01.592608 [debug] [MainThread]: Flushing usage events
+[0m23:20:02.217878 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:20:35.410982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e36b3730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e262e190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e262e130>]}
+
+
+============================== 23:20:35.415923 | dc34d460-88e8-452a-93ec-c07ba04c47cf ==============================
+[0m23:20:35.415923 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:20:35.417471 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt deps', 'send_anonymous_usage_stats': 'True'}
+[0m23:20:35.560184 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dc34d460-88e8-452a-93ec-c07ba04c47cf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e262e1f0>]}
+[0m23:20:36.747428 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-4k1fucdn'
+[0m23:20:36.749424 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:20:36.968561 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:20:36.970981 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:20:37.100789 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:20:37.106806 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:20:37.232414 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:20:37.236373 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:20:37.361463 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:20:37.367829 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:20:41.820077 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:20:41.822236 [info ] [MainThread]: Up to date!
+[0m23:20:41.823799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'dc34d460-88e8-452a-93ec-c07ba04c47cf', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e2546790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e242d520>]}
+[0m23:20:41.825604 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:20:44.181825 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:20:44.183632 [info ] [MainThread]: Up to date!
+[0m23:20:44.184900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'dc34d460-88e8-452a-93ec-c07ba04c47cf', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e2546790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e242d6d0>]}
+[0m23:20:44.186167 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:20:50.141858 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:20:50.143636 [info ] [MainThread]: Up to date!
+[0m23:20:50.145091 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'dc34d460-88e8-452a-93ec-c07ba04c47cf', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e2546790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e242dac0>]}
+[0m23:20:50.148253 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.826659, "process_in_blocks": "0", "process_kernel_time": 0.504319, "process_mem_max_rss": "98656", "process_out_blocks": "896", "process_user_time": 1.809618}
+[0m23:20:50.150441 [debug] [MainThread]: Command `dbt deps` succeeded at 23:20:50.150262 after 14.83 seconds
+[0m23:20:50.151753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e36b3730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e3553ee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f30e3594640>]}
+[0m23:20:50.153138 [debug] [MainThread]: Flushing usage events
+[0m23:20:50.591172 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:20:52.164961 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8b855700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8a7d0130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8a7d00d0>]}
+
+
+============================== 23:20:52.169481 | cd82d76e-9d01-4a22-912a-4b511f71590d ==============================
+[0m23:20:52.169481 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:20:52.171292 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'profiles_dir': '/usr/app', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:20:52.182409 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:20:52.184472 [info ] [MainThread]: python version: 3.9.23
+[0m23:20:52.186627 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:20:52.188874 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:20:52.311852 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:20:52.313893 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:20:52.315216 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:20:52.317593 [info ] [MainThread]: adapter type: duckdb
+[0m23:20:52.318867 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:20:52.441826 [info ] [MainThread]: Configuration:
+[0m23:20:52.445336 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:20:52.447933 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:20:52.450559 [info ] [MainThread]: Required dependencies:
+[0m23:20:52.452692 [debug] [MainThread]: Executing "git --help"
+[0m23:20:52.458039 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:20:52.460228 [info ] [MainThread]: Connection:
+[0m23:20:52.462590 [info ] [MainThread]:   database: minio_catalog
+[0m23:20:52.464338 [info ] [MainThread]:   schema: main
+[0m23:20:52.465906 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:20:52.467724 [info ] [MainThread]:   config_options: None
+[0m23:20:52.468999 [info ] [MainThread]:   extensions: None
+[0m23:20:52.470668 [info ] [MainThread]:   settings: {}
+[0m23:20:52.472178 [info ] [MainThread]:   external_root: .
+[0m23:20:52.473325 [info ] [MainThread]:   use_credential_provider: None
+[0m23:20:52.475068 [info ] [MainThread]:   attach: None
+[0m23:20:52.476437 [info ] [MainThread]:   filesystems: None
+[0m23:20:52.477833 [info ] [MainThread]:   remote: None
+[0m23:20:52.479026 [info ] [MainThread]:   plugins: None
+[0m23:20:52.480639 [info ] [MainThread]:   disable_transactions: False
+[0m23:20:52.482282 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:20:52.538045 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:20:52.562258 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:20:52.564611 [debug] [MainThread]: On debug: select 1 as id
+[0m23:20:52.567743 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:20:52.580067 [debug] [MainThread]: SQL status: OK in 0.012 seconds
+[0m23:20:52.583859 [debug] [MainThread]: On debug: Close
+[0m23:20:52.586312 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:20:52.588947 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:20:52.591252 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:20:52.593909 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.52624476, "process_in_blocks": "0", "process_kernel_time": 0.070896, "process_mem_max_rss": "140708", "process_out_blocks": "0", "process_user_time": 1.6205}
+[0m23:20:52.596574 [debug] [MainThread]: Command `dbt debug` failed at 23:20:52.596424 after 0.53 seconds
+[0m23:20:52.597744 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:20:52.599400 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8b855700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8a8463a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f7e8a876190>]}
+[0m23:20:52.601710 [debug] [MainThread]: Flushing usage events
+[0m23:20:53.231446 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:21:26.235314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2d0a24640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf99e1f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf99e190>]}
+
+
+============================== 23:21:26.240882 | 63100264-2691-4ff3-93a1-e8321a8dc93f ==============================
+[0m23:21:26.240882 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:21:26.242926 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'profiles_dir': '/usr/app', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt deps', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:21:26.396398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '63100264-2691-4ff3-93a1-e8321a8dc93f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf99e2b0>]}
+[0m23:21:27.572207 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-a2sm9qu2'
+[0m23:21:27.574435 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:21:27.816418 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:21:27.818860 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:21:28.190604 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:21:28.194653 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:21:28.322302 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:21:28.326749 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:21:28.461770 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:21:28.469746 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:21:33.132871 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:21:33.134522 [info ] [MainThread]: Up to date!
+[0m23:21:33.135893 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '63100264-2691-4ff3-93a1-e8321a8dc93f', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf8f7250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf79c550>]}
+[0m23:21:33.137165 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:21:35.160763 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:21:35.163129 [info ] [MainThread]: Up to date!
+[0m23:21:35.165281 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '63100264-2691-4ff3-93a1-e8321a8dc93f', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf8f7250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf79cd00>]}
+[0m23:21:35.167163 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:21:41.261703 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:21:41.263322 [info ] [MainThread]: Up to date!
+[0m23:21:41.265238 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '63100264-2691-4ff3-93a1-e8321a8dc93f', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf8f7250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf79c5b0>]}
+[0m23:21:41.267953 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 15.141527, "process_in_blocks": "0", "process_kernel_time": 0.47754, "process_mem_max_rss": "98584", "process_out_blocks": "896", "process_user_time": 1.631595}
+[0m23:21:41.269639 [debug] [MainThread]: Command `dbt deps` succeeded at 23:21:41.269504 after 15.14 seconds
+[0m23:21:41.271538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2d0a24640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2d08ff760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fd2cf99e2b0>]}
+[0m23:21:41.273261 [debug] [MainThread]: Flushing usage events
+[0m23:21:41.851972 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:21:43.383424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c86df4700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c85d6e130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c85d6e0d0>]}
+
+
+============================== 23:21:43.388012 | 50254e0c-acdf-4a1d-beff-bd3edb8c1776 ==============================
+[0m23:21:43.388012 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:21:43.390140 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:21:43.400682 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:21:43.402327 [info ] [MainThread]: python version: 3.9.23
+[0m23:21:43.404045 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:21:43.405275 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:21:43.511958 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:21:43.513610 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:21:43.515790 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:21:43.518953 [info ] [MainThread]: adapter type: duckdb
+[0m23:21:43.520233 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:21:43.645260 [info ] [MainThread]: Configuration:
+[0m23:21:43.648168 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:21:43.651338 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:21:43.654148 [info ] [MainThread]: Required dependencies:
+[0m23:21:43.656199 [debug] [MainThread]: Executing "git --help"
+[0m23:21:43.662058 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:21:43.664189 [info ] [MainThread]: Connection:
+[0m23:21:43.666604 [info ] [MainThread]:   database: minio_catalog
+[0m23:21:43.668468 [info ] [MainThread]:   schema: main
+[0m23:21:43.670128 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:21:43.671655 [info ] [MainThread]:   config_options: None
+[0m23:21:43.672853 [info ] [MainThread]:   extensions: None
+[0m23:21:43.674776 [info ] [MainThread]:   settings: {}
+[0m23:21:43.676380 [info ] [MainThread]:   external_root: .
+[0m23:21:43.677810 [info ] [MainThread]:   use_credential_provider: None
+[0m23:21:43.679215 [info ] [MainThread]:   attach: None
+[0m23:21:43.680749 [info ] [MainThread]:   filesystems: None
+[0m23:21:43.682674 [info ] [MainThread]:   remote: None
+[0m23:21:43.684167 [info ] [MainThread]:   plugins: None
+[0m23:21:43.685336 [info ] [MainThread]:   disable_transactions: False
+[0m23:21:43.686935 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:21:43.741364 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:21:43.765291 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:21:43.768590 [debug] [MainThread]: On debug: select 1 as id
+[0m23:21:43.771286 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:21:43.784392 [debug] [MainThread]: SQL status: OK in 0.013 seconds
+[0m23:21:43.787666 [debug] [MainThread]: On debug: Close
+[0m23:21:43.790206 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:21:43.792529 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:21:43.795201 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m23:21:43.798717 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.504378, "process_in_blocks": "0", "process_kernel_time": 0.089921, "process_mem_max_rss": "140552", "process_out_blocks": "0", "process_user_time": 1.558636}
+[0m23:21:43.801758 [debug] [MainThread]: Command `dbt debug` failed at 23:21:43.801348 after 0.51 seconds
+[0m23:21:43.804099 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:21:43.806403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c86df4700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c85de43a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8c85e14190>]}
+[0m23:21:43.808938 [debug] [MainThread]: Flushing usage events
+[0m23:21:44.620085 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:23:27.712571 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdd0cc9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdc01a250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdc01a1f0>]}
+
+
+============================== 23:23:27.721400 | 54a661c8-46ee-4f9d-b838-af5ec41deb9b ==============================
+[0m23:23:27.721400 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:23:27.723719 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt deps', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:23:27.890683 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '54a661c8-46ee-4f9d-b838-af5ec41deb9b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bde73a1f0>]}
+[0m23:23:29.168148 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-st5xkfp2'
+[0m23:23:29.169844 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:23:29.434236 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:23:29.436916 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:23:29.727828 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:23:29.732587 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:23:29.852539 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:23:29.856371 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:23:29.979505 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:23:29.986002 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:23:34.550014 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:23:34.551741 [info ] [MainThread]: Up to date!
+[0m23:23:34.554134 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '54a661c8-46ee-4f9d-b838-af5ec41deb9b', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdc0fa040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdbe135b0>]}
+[0m23:23:34.555842 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:23:36.728610 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:23:36.730320 [info ] [MainThread]: Up to date!
+[0m23:23:36.732020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '54a661c8-46ee-4f9d-b838-af5ec41deb9b', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdc0fa040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdbe13d30>]}
+[0m23:23:36.734243 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:23:43.162803 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:23:43.165334 [info ] [MainThread]: Up to date!
+[0m23:23:43.167231 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '54a661c8-46ee-4f9d-b838-af5ec41deb9b', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdc0fa040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdbe13940>]}
+[0m23:23:43.170112 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 15.580922, "process_in_blocks": "0", "process_kernel_time": 0.510249, "process_mem_max_rss": "101040", "process_out_blocks": "2240", "process_user_time": 2.197195}
+[0m23:23:43.172414 [debug] [MainThread]: Command `dbt deps` succeeded at 23:23:43.172132 after 15.58 seconds
+[0m23:23:43.173813 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdd0cc9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdcf7fac0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8bdd303d30>]}
+[0m23:23:43.175007 [debug] [MainThread]: Flushing usage events
+[0m23:23:43.766169 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:23:45.556710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a64833700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a637ad130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a637ad0d0>]}
+
+
+============================== 23:23:45.561981 | 6b81dcf7-7b7e-4297-9168-006224c1e43e ==============================
+[0m23:23:45.561981 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:23:45.563666 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:23:45.575992 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:23:45.577685 [info ] [MainThread]: python version: 3.9.23
+[0m23:23:45.579293 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:23:45.581420 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:23:45.697288 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:23:45.700003 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:23:45.701326 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:23:45.704045 [info ] [MainThread]: adapter type: duckdb
+[0m23:23:45.705536 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:23:45.842515 [info ] [MainThread]: Configuration:
+[0m23:23:45.844791 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:23:45.846325 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:23:45.847798 [info ] [MainThread]: Required dependencies:
+[0m23:23:45.849154 [debug] [MainThread]: Executing "git --help"
+[0m23:23:45.855712 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:23:45.858030 [debug] [MainThread]: STDERR: "b''"
+[0m23:23:45.860559 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:23:45.862260 [info ] [MainThread]: Connection:
+[0m23:23:45.863711 [info ] [MainThread]:   database: minio_catalog
+[0m23:23:45.865603 [info ] [MainThread]:   schema: main
+[0m23:23:45.867435 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:23:45.869070 [info ] [MainThread]:   config_options: None
+[0m23:23:45.870437 [info ] [MainThread]:   extensions: None
+[0m23:23:45.871751 [info ] [MainThread]:   settings: {}
+[0m23:23:45.873142 [info ] [MainThread]:   external_root: .
+[0m23:23:45.874651 [info ] [MainThread]:   use_credential_provider: None
+[0m23:23:45.876043 [info ] [MainThread]:   attach: None
+[0m23:23:45.877403 [info ] [MainThread]:   filesystems: None
+[0m23:23:45.878748 [info ] [MainThread]:   remote: None
+[0m23:23:45.881364 [info ] [MainThread]:   plugins: None
+[0m23:23:45.883696 [info ] [MainThread]:   disable_transactions: False
+[0m23:23:45.885607 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:23:45.947407 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:23:45.971243 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:23:45.973445 [debug] [MainThread]: On debug: select 1 as id
+[0m23:23:45.975895 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:23:45.992242 [debug] [MainThread]: SQL status: OK in 0.016 seconds
+[0m23:23:45.995245 [debug] [MainThread]: On debug: Close
+[0m23:23:45.997478 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:23:45.999071 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:23:46.000914 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.53982013, "process_in_blocks": "0", "process_kernel_time": 0.099356, "process_mem_max_rss": "140592", "process_out_blocks": "40", "process_user_time": 1.7288}
+[0m23:23:46.002416 [debug] [MainThread]: Command `dbt debug` succeeded at 23:23:46.002259 after 0.54 seconds
+[0m23:23:46.003287 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:23:46.004531 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a64833700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a645f3f40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5a6011d220>]}
+[0m23:23:46.005893 [debug] [MainThread]: Flushing usage events
+[0m23:23:46.626595 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:23:48.354790 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9313b8b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9312b081c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9312b08160>]}
+
+
+============================== 23:23:48.360181 | 8dd4a435-506e-417c-868b-acc6d9d7d490 ==============================
+[0m23:23:48.360181 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:23:48.362316 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt compile', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:23:48.636115 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f931554ff40>]}
+[0m23:23:48.717887 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f930f522ac0>]}
+[0m23:23:48.721552 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:23:48.872314 [debug] [MainThread]: checksum: 44f4b502e2ddc67beed4db71ce39b63f2d3b7fc0b96e49a69b096c8f6cc370bc, vars: {}, profile: , target: , version: 1.10.7
+[0m23:23:48.954504 [debug] [MainThread]: Failed to load parsed file from disk at /usr/app/target/partial_parse.msgpack: Field "docs" of type MutableMapping[str, Documentation] in Manifest has invalid value {'dbt.__overview__': {'unique_id': 'dbt.__overview__', 'package_name': 'dbt', 'root_path': '/usr/local/lib/python3.9/site-packages/dbt/include/global_project', 'path': 'overview.md', 'original_file_path': 'docs/overview.md', 'name': '__overview__', 'block_contents': "### Welcome!\n\nWelcome to the auto-generated documentation for your dbt project!\n\n### Navigation\n\nYou can use the `Project` and `Database` navigation tabs on the left side of the window to explore the models\nin your project.\n\n#### Project Tab\nThe `Project` tab mirrors the directory structure of your dbt project. In this tab, you can see all of the\nmodels defined in your dbt project, as well as models imported from dbt packages.\n\n#### Database Tab\nThe `Database` tab also exposes your models, but in a format that looks more like a database explorer. This view\nshows relations (tables and views) grouped into database schemas. Note that ephemeral models are _not_ shown\nin this interface, as they do not exist in the database.\n\n### Graph Exploration\nYou can click the blue icon on the bottom-right corner of the page to view the lineage graph of your models.\n\nOn model pages, you'll see the immediate parents and children of the model you're exploring. By clicking the `Expand`\nbutton at the top-right of this lineage pane, you'll be able to see all of the models that are used to build,\nor are built from, the model you're exploring.\n\nOnce expanded, you'll be able to use the `--select` and `--exclude` model selection syntax to filter the\nmodels in the graph. For more information on model selection, check out the [dbt docs](https://docs.getdbt.com/docs/model-selection-syntax).\n\nNote that you can also right-click on models to interactively filter and explore the graph.\n\n---\n\n### More information\n\n- [What is dbt](https://docs.getdbt.com/docs/overview)?\n- Read the [dbt viewpoint](https://docs.getdbt.com/docs/viewpoint)\n- [Installation](https://docs.getdbt.com/docs/installation)\n- Join the [dbt Community](https://www.getdbt.com/community/) for questions and discussion"}}
+[0m23:23:48.957361 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f93133e8ee0>]}
+[0m23:23:53.769179 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f930cc9c130>]}
+[0m23:23:53.928241 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:23:53.936606 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:23:53.964286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f930cc9cc10>]}
+[0m23:23:53.966449 [info ] [MainThread]: Found 3 models, 2 data tests, 3 sources, 617 macros
+[0m23:23:53.968092 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f930cbcd430>]}
+[0m23:23:53.971226 [info ] [MainThread]: 
+[0m23:23:53.973241 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:23:53.975055 [info ] [MainThread]: 
+[0m23:23:53.977853 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:23:53.986223 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_minio_catalog'
+[0m23:23:53.989218 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main'
+[0m23:23:54.031281 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:23:54.031857 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:23:54.033548 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: BEGIN
+[0m23:23:54.035156 [debug] [ThreadPool]: On list_minio_catalog_main: BEGIN
+[0m23:23:54.036877 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:23:54.037947 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:23:54.055548 [debug] [ThreadPool]: SQL status: OK in 0.019 seconds
+[0m23:23:54.056433 [debug] [ThreadPool]: SQL status: OK in 0.018 seconds
+[0m23:23:54.057764 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:23:54.059452 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:23:54.061529 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_minio_catalog"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_minio_catalog'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:23:54.063073 [debug] [ThreadPool]: On list_minio_catalog_main: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:23:54.073176 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m23:23:54.073921 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m23:23:54.076320 [debug] [ThreadPool]: On list_minio_catalog_main: ROLLBACK
+[0m23:23:54.078507 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: ROLLBACK
+[0m23:23:54.079999 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main'
+[0m23:23:54.081909 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_minio_catalog'
+[0m23:23:54.082869 [debug] [ThreadPool]: On list_minio_catalog_main: Close
+[0m23:23:54.084182 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: Close
+[0m23:23:54.088435 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8dd4a435-506e-417c-868b-acc6d9d7d490', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f930f522b80>]}
+[0m23:23:54.097036 [debug] [Thread-1  ]: Began running node model.datalake_project.minio_buckets
+[0m23:23:54.097730 [debug] [Thread-2  ]: Began running node model.datalake_project.minio_data_catalog
+[0m23:23:54.098348 [debug] [Thread-3  ]: Began running node model.datalake_project.my_first_dbt_model
+[0m23:23:54.099834 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_minio_catalog, now model.datalake_project.minio_buckets)
+[0m23:23:54.102374 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main, now model.datalake_project.minio_data_catalog)
+[0m23:23:54.104377 [debug] [Thread-3  ]: Acquiring new duckdb connection 'model.datalake_project.my_first_dbt_model'
+[0m23:23:54.105710 [debug] [Thread-1  ]: Began compiling node model.datalake_project.minio_buckets
+[0m23:23:54.107411 [debug] [Thread-2  ]: Began compiling node model.datalake_project.minio_data_catalog
+[0m23:23:54.109464 [debug] [Thread-3  ]: Began compiling node model.datalake_project.my_first_dbt_model
+[0m23:23:54.120707 [debug] [Thread-1  ]: Writing injected SQL for node "model.datalake_project.minio_buckets"
+[0m23:23:54.126429 [debug] [Thread-2  ]: Writing injected SQL for node "model.datalake_project.minio_data_catalog"
+[0m23:23:54.133061 [debug] [Thread-3  ]: Writing injected SQL for node "model.datalake_project.my_first_dbt_model"
+[0m23:23:54.159809 [debug] [Thread-3  ]: Began executing node model.datalake_project.my_first_dbt_model
+[0m23:23:54.160397 [debug] [Thread-2  ]: Began executing node model.datalake_project.minio_data_catalog
+[0m23:23:54.161909 [debug] [Thread-3  ]: Finished running node model.datalake_project.my_first_dbt_model
+[0m23:23:54.163900 [debug] [Thread-2  ]: Finished running node model.datalake_project.minio_data_catalog
+[0m23:23:54.166566 [debug] [Thread-1  ]: Began executing node model.datalake_project.minio_buckets
+[0m23:23:54.168540 [debug] [Thread-4  ]: Began running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:23:54.170741 [debug] [Thread-1  ]: Finished running node model.datalake_project.minio_buckets
+[0m23:23:54.172389 [debug] [Thread-4  ]: Acquiring new duckdb connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8'
+[0m23:23:54.174290 [debug] [Thread-2  ]: Began running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:23:54.175316 [debug] [Thread-4  ]: Began compiling node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:23:54.177410 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly model.datalake_project.minio_data_catalog, now test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05)
+[0m23:23:54.198665 [debug] [Thread-4  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8"
+[0m23:23:54.199912 [debug] [Thread-2  ]: Began compiling node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:23:54.209176 [debug] [Thread-2  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05"
+[0m23:23:54.219557 [debug] [Thread-4  ]: Began executing node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:23:54.221951 [debug] [Thread-4  ]: Finished running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:23:54.222460 [debug] [Thread-2  ]: Began executing node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:23:54.225159 [debug] [Thread-2  ]: Finished running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:23:54.227997 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:23:54.229423 [debug] [MainThread]: Connection 'model.datalake_project.minio_buckets' was properly closed.
+[0m23:23:54.230822 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05' was properly closed.
+[0m23:23:54.232014 [debug] [MainThread]: Connection 'model.datalake_project.my_first_dbt_model' was properly closed.
+[0m23:23:54.233741 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8' was properly closed.
+[0m23:23:54.236357 [debug] [MainThread]: Command end result
+[0m23:23:54.294152 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:23:54.302908 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:23:54.317123 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:23:54.319206 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 6.0571623, "process_in_blocks": "0", "process_kernel_time": 0.268241, "process_mem_max_rss": "168848", "process_out_blocks": "72", "process_user_time": 4.182586}
+[0m23:23:54.321065 [debug] [MainThread]: Command `dbt compile` succeeded at 23:23:54.320855 after 6.06 seconds
+[0m23:23:54.322428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9313b8b730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f93139f0340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9313348940>]}
+[0m23:23:54.324594 [debug] [MainThread]: Flushing usage events
+[0m23:23:54.881982 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:23:56.618393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcde42e790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcdd3ab1c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcdd3ab160>]}
+
+
+============================== 23:23:56.623515 | e7a5696a-cafb-46e5-8b1f-b25d997d3fef ==============================
+[0m23:23:56.623515 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:23:56.625326 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt docs generate', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:23:56.879615 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcdfdf2f10>]}
+[0m23:23:56.945586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcdd40a070>]}
+[0m23:23:56.949972 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:23:57.095078 [debug] [MainThread]: checksum: 44f4b502e2ddc67beed4db71ce39b63f2d3b7fc0b96e49a69b096c8f6cc370bc, vars: {}, profile: , target: , version: 1.10.7
+[0m23:24:00.098389 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:24:00.099871 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:24:00.163362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcd8f95130>]}
+[0m23:24:00.188166 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcd8fb5b50>]}
+[0m23:24:00.190297 [info ] [MainThread]: Found 3 models, 2 data tests, 3 sources, 617 macros
+[0m23:24:00.191826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcd8fb5a60>]}
+[0m23:24:00.194367 [info ] [MainThread]: 
+[0m23:24:00.195805 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:24:00.196944 [info ] [MainThread]: 
+[0m23:24:00.199179 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:24:00.209299 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_minio_catalog'
+[0m23:24:00.210784 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main'
+[0m23:24:00.319068 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:24:00.319574 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:24:00.320645 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: BEGIN
+[0m23:24:00.321877 [debug] [ThreadPool]: On list_minio_catalog_main: BEGIN
+[0m23:24:00.323278 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:24:00.324597 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:24:00.338856 [debug] [ThreadPool]: SQL status: OK in 0.014 seconds
+[0m23:24:00.339545 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m23:24:00.341097 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:24:00.343704 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:24:00.345514 [debug] [ThreadPool]: On list_minio_catalog_main: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:24:00.347165 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_minio_catalog"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_minio_catalog'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:24:00.360059 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m23:24:00.360708 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m23:24:00.363059 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: ROLLBACK
+[0m23:24:00.365471 [debug] [ThreadPool]: On list_minio_catalog_main: ROLLBACK
+[0m23:24:00.366908 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_minio_catalog'
+[0m23:24:00.368172 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main'
+[0m23:24:00.369000 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: Close
+[0m23:24:00.370096 [debug] [ThreadPool]: On list_minio_catalog_main: Close
+[0m23:24:00.373386 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e7a5696a-cafb-46e5-8b1f-b25d997d3fef', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcd9c68df0>]}
+[0m23:24:00.378830 [debug] [Thread-1  ]: Began running node model.datalake_project.minio_buckets
+[0m23:24:00.379360 [debug] [Thread-2  ]: Began running node model.datalake_project.minio_data_catalog
+[0m23:24:00.380069 [debug] [Thread-3  ]: Began running node model.datalake_project.my_first_dbt_model
+[0m23:24:00.381316 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main, now model.datalake_project.minio_buckets)
+[0m23:24:00.383055 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_minio_catalog, now model.datalake_project.minio_data_catalog)
+[0m23:24:00.384428 [debug] [Thread-3  ]: Acquiring new duckdb connection 'model.datalake_project.my_first_dbt_model'
+[0m23:24:00.386470 [debug] [Thread-1  ]: Began compiling node model.datalake_project.minio_buckets
+[0m23:24:00.388131 [debug] [Thread-2  ]: Began compiling node model.datalake_project.minio_data_catalog
+[0m23:24:00.389799 [debug] [Thread-3  ]: Began compiling node model.datalake_project.my_first_dbt_model
+[0m23:24:00.401821 [debug] [Thread-1  ]: Writing injected SQL for node "model.datalake_project.minio_buckets"
+[0m23:24:00.406777 [debug] [Thread-2  ]: Writing injected SQL for node "model.datalake_project.minio_data_catalog"
+[0m23:24:00.411815 [debug] [Thread-3  ]: Writing injected SQL for node "model.datalake_project.my_first_dbt_model"
+[0m23:24:00.423543 [debug] [Thread-2  ]: Began executing node model.datalake_project.minio_data_catalog
+[0m23:24:00.424089 [debug] [Thread-3  ]: Began executing node model.datalake_project.my_first_dbt_model
+[0m23:24:00.424532 [debug] [Thread-1  ]: Began executing node model.datalake_project.minio_buckets
+[0m23:24:00.425767 [debug] [Thread-2  ]: Finished running node model.datalake_project.minio_data_catalog
+[0m23:24:00.427775 [debug] [Thread-3  ]: Finished running node model.datalake_project.my_first_dbt_model
+[0m23:24:00.429408 [debug] [Thread-1  ]: Finished running node model.datalake_project.minio_buckets
+[0m23:24:00.431229 [debug] [Thread-4  ]: Began running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:24:00.433442 [debug] [Thread-2  ]: Began running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:24:00.434553 [debug] [Thread-4  ]: Acquiring new duckdb connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8'
+[0m23:24:00.436112 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly model.datalake_project.minio_data_catalog, now test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05)
+[0m23:24:00.437348 [debug] [Thread-4  ]: Began compiling node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:24:00.438765 [debug] [Thread-2  ]: Began compiling node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:24:00.454725 [debug] [Thread-4  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8"
+[0m23:24:00.461317 [debug] [Thread-2  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05"
+[0m23:24:00.470060 [debug] [Thread-4  ]: Began executing node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:24:00.471909 [debug] [Thread-4  ]: Finished running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:24:00.472358 [debug] [Thread-2  ]: Began executing node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:24:00.474322 [debug] [Thread-2  ]: Finished running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:24:00.476392 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:24:00.477854 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05' was properly closed.
+[0m23:24:00.478965 [debug] [MainThread]: Connection 'model.datalake_project.minio_buckets' was properly closed.
+[0m23:24:00.480208 [debug] [MainThread]: Connection 'model.datalake_project.my_first_dbt_model' was properly closed.
+[0m23:24:00.481258 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8' was properly closed.
+[0m23:24:00.482956 [debug] [MainThread]: Command end result
+[0m23:24:00.622642 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:24:00.632036 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:24:00.646099 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:24:00.667770 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m23:24:00.669265 [info ] [MainThread]: Building catalog
+[0m23:24:00.682379 [debug] [ThreadPool]: Acquiring new duckdb connection 'minio_catalog.information_schema'
+[0m23:24:00.691581 [debug] [ThreadPool]: Using duckdb connection "minio_catalog.information_schema"
+[0m23:24:00.694368 [debug] [ThreadPool]: On minio_catalog.information_schema: BEGIN
+[0m23:24:00.695855 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:24:00.697881 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m23:24:00.699359 [debug] [ThreadPool]: Using duckdb connection "minio_catalog.information_schema"
+[0m23:24:00.701049 [debug] [ThreadPool]: On minio_catalog.information_schema: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "minio_catalog.information_schema"} */
+with relations AS (
+      select
+        t.table_name
+        , t.database_name
+        , t.schema_name
+        , 'BASE TABLE' as table_type
+        , t.comment as table_comment
+      from duckdb_tables() t
+      WHERE t.database_name = 'minio_catalog'
+      UNION ALL
+      SELECT v.view_name as table_name
+      , v.database_name
+      , v.schema_name
+      , 'VIEW' as table_type
+      , v.comment as table_comment
+      from duckdb_views() v
+      WHERE v.database_name = 'minio_catalog'
+    )
+    select
+        'minio_catalog' as table_database,
+        r.schema_name as table_schema,
+        r.table_name,
+        r.table_type,
+        r.table_comment,
+        c.column_name,
+        c.column_index as column_index,
+        c.data_type as column_type,
+        c.comment as column_comment,
+        NULL as table_owner
+    FROM relations r JOIN duckdb_columns() c ON r.schema_name = c.schema_name AND r.table_name = c.table_name
+    WHERE (upper(r.schema_name) = upper('minio_raw') or upper(r.schema_name) = upper('main_minio_catalog') or upper(r.schema_name) = upper('main'))
+    ORDER BY
+        r.schema_name,
+        r.table_name,
+        c.column_index
+[0m23:24:00.711653 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m23:24:00.715168 [debug] [ThreadPool]: On minio_catalog.information_schema: ROLLBACK
+[0m23:24:00.717280 [debug] [ThreadPool]: Failed to rollback 'minio_catalog.information_schema'
+[0m23:24:00.718334 [debug] [ThreadPool]: On minio_catalog.information_schema: Close
+[0m23:24:00.732181 [debug] [MainThread]: Wrote artifact CatalogArtifact to /usr/app/target/catalog.json
+[0m23:24:00.799387 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:24:00.810968 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:24:00.812700 [info ] [MainThread]: Catalog written to /usr/app/target/catalog.json
+[0m23:24:00.814775 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 4.2915826, "process_in_blocks": "0", "process_kernel_time": 0.251719, "process_mem_max_rss": "176044", "process_out_blocks": "0", "process_user_time": 2.346022}
+[0m23:24:00.816563 [debug] [MainThread]: Command `dbt docs generate` succeeded at 23:24:00.816411 after 4.29 seconds
+[0m23:24:00.818370 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m23:24:00.820136 [debug] [MainThread]: Connection 'minio_catalog.information_schema' was properly closed.
+[0m23:24:00.821910 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcde42e790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcdfdf2f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbcd8f545b0>]}
+[0m23:24:00.823823 [debug] [MainThread]: Flushing usage events
+[0m23:24:01.462024 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:24:03.394625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9609d51760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9608cce250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9608cce1f0>]}
+
+
+============================== 23:24:03.399659 | ec412528-5b0c-40aa-bbf9-f4b0a8aeccf1 ==============================
+[0m23:24:03.399659 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:24:03.401542 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt docs serve --host 0.0.0.0 --port 8080 --no-browser', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:24:03.672698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ec412528-5b0c-40aa-bbf9-f4b0a8aeccf1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f960565d4f0>]}
+[0m23:24:03.758037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ec412528-5b0c-40aa-bbf9-f4b0a8aeccf1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9609523070>]}
+[0m23:34:40.322608 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f413b018a00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f650d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f65070>]}
+
+
+============================== 23:34:40.330546 | ff73d2c5-a541-4efb-8029-50ea69e53cc4 ==============================
+[0m23:34:40.330546 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:34:40.332261 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt deps', 'send_anonymous_usage_stats': 'True'}
+[0m23:34:40.497864 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ff73d2c5-a541-4efb-8029-50ea69e53cc4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f29e50>]}
+[0m23:34:41.715327 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-q4w2t_0u'
+[0m23:34:41.717319 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m23:34:42.014798 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m23:34:42.016969 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json
+[0m23:34:42.278576 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_external_tables.json 200
+[0m23:34:42.282890 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json
+[0m23:34:42.419351 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/codegen.json 200
+[0m23:34:42.424203 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m23:34:42.544762 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m23:34:42.550560 [info ] [MainThread]: Installing dbt-labs/dbt_external_tables
+[0m23:34:46.837537 [info ] [MainThread]: Installed from version 0.11.1
+[0m23:34:46.839788 [info ] [MainThread]: Up to date!
+[0m23:34:46.841879 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'ff73d2c5-a541-4efb-8029-50ea69e53cc4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f4e790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139d5ee50>]}
+[0m23:34:46.843485 [info ] [MainThread]: Installing dbt-labs/codegen
+[0m23:34:48.781326 [info ] [MainThread]: Installed from version 0.13.1
+[0m23:34:48.783185 [info ] [MainThread]: Up to date!
+[0m23:34:48.784746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'ff73d2c5-a541-4efb-8029-50ea69e53cc4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f4e790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139d5e8e0>]}
+[0m23:34:48.785995 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m23:34:54.474285 [info ] [MainThread]: Installed from version 1.3.0
+[0m23:34:54.476788 [info ] [MainThread]: Up to date!
+[0m23:34:54.478878 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': 'ff73d2c5-a541-4efb-8029-50ea69e53cc4', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f4e790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139d5e310>]}
+[0m23:34:54.481983 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 14.262025, "process_in_blocks": "0", "process_kernel_time": 0.485969, "process_mem_max_rss": "100396", "process_out_blocks": "2240", "process_user_time": 1.943877}
+[0m23:34:54.484438 [debug] [MainThread]: Command `dbt deps` succeeded at 23:34:54.484102 after 14.26 seconds
+[0m23:34:54.486401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f413b018a00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f413aea9dc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4139f29e50>]}
+[0m23:34:54.488427 [debug] [MainThread]: Flushing usage events
+[0m23:34:55.037962 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:34:56.571020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1f1708790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1f0683160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1f0683100>]}
+
+
+============================== 23:34:56.576192 | 545b23cd-120e-4ebe-99c3-29cdf80ef3d7 ==============================
+[0m23:34:56.576192 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:34:56.577756 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/usr/app/logs', 'fail_fast': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m23:34:56.589049 [info ] [MainThread]: dbt version: 1.10.7
+[0m23:34:56.590463 [info ] [MainThread]: python version: 3.9.23
+[0m23:34:56.591783 [info ] [MainThread]: python path: /usr/local/bin/python3.9
+[0m23:34:56.593412 [info ] [MainThread]: os info: Linux-5.15.146.1-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[0m23:34:56.707358 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m23:34:56.709386 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m23:34:56.710993 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m23:34:56.713943 [info ] [MainThread]: adapter type: duckdb
+[0m23:34:56.715249 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:34:56.842586 [info ] [MainThread]: Configuration:
+[0m23:34:56.844968 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:34:56.846833 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:34:56.848245 [info ] [MainThread]: Required dependencies:
+[0m23:34:56.849809 [debug] [MainThread]: Executing "git --help"
+[0m23:34:56.854819 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:34:56.856400 [debug] [MainThread]: STDERR: "b''"
+[0m23:34:56.857932 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:34:56.859691 [info ] [MainThread]: Connection:
+[0m23:34:56.861050 [info ] [MainThread]:   database: minio_catalog
+[0m23:34:56.862580 [info ] [MainThread]:   schema: main
+[0m23:34:56.865314 [info ] [MainThread]:   path: /tmp/minio_catalog.duckdb
+[0m23:34:56.866805 [info ] [MainThread]:   config_options: None
+[0m23:34:56.868067 [info ] [MainThread]:   extensions: None
+[0m23:34:56.869204 [info ] [MainThread]:   settings: {}
+[0m23:34:56.870444 [info ] [MainThread]:   external_root: .
+[0m23:34:56.872823 [info ] [MainThread]:   use_credential_provider: None
+[0m23:34:56.874340 [info ] [MainThread]:   attach: None
+[0m23:34:56.875956 [info ] [MainThread]:   filesystems: None
+[0m23:34:56.878076 [info ] [MainThread]:   remote: None
+[0m23:34:56.880071 [info ] [MainThread]:   plugins: None
+[0m23:34:56.881431 [info ] [MainThread]:   disable_transactions: False
+[0m23:34:56.883086 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:34:56.947453 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:34:56.972919 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:34:56.974801 [debug] [MainThread]: On debug: select 1 as id
+[0m23:34:56.976310 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:34:56.993601 [debug] [MainThread]: SQL status: OK in 0.017 seconds
+[0m23:34:56.996153 [debug] [MainThread]: On debug: Close
+[0m23:34:56.998506 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:34:57.000251 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:34:57.002857 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.53143436, "process_in_blocks": "0", "process_kernel_time": 0.070638, "process_mem_max_rss": "140556", "process_out_blocks": "40", "process_user_time": 1.574239}
+[0m23:34:57.004920 [debug] [MainThread]: Command `dbt debug` succeeded at 23:34:57.004701 after 0.53 seconds
+[0m23:34:57.006113 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:34:57.007094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1f1708790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1ec747b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa1ec75f940>]}
+[0m23:34:57.008505 [debug] [MainThread]: Flushing usage events
+[0m23:34:57.619698 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:34:59.181041 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77efbac730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77eeb2a1c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77eeb2a160>]}
+
+
+============================== 23:34:59.185980 | 54e59cf2-46f8-4e8d-a7b2-3997e733de97 ==============================
+[0m23:34:59.185980 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:34:59.187644 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'debug': 'False', 'warn_error': 'None', 'log_path': '/usr/app/logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt compile', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:34:59.424529 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77f1564f40>]}
+[0m23:34:59.490796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77eb544ac0>]}
+[0m23:34:59.494817 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:34:59.637805 [debug] [MainThread]: checksum: 44f4b502e2ddc67beed4db71ce39b63f2d3b7fc0b96e49a69b096c8f6cc370bc, vars: {}, profile: , target: , version: 1.10.7
+[0m23:35:03.527824 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 2 files added, 1 files changed.
+[0m23:35:03.529323 [debug] [MainThread]: Partial parsing: added file: datalake_project://models/minio_schemas/system_dashboard.sql
+[0m23:35:03.530752 [debug] [MainThread]: Partial parsing: added file: datalake_project://models/minio_schemas/dynamic_buckets.sql
+[0m23:35:03.532320 [debug] [MainThread]: Partial parsing: updated file: datalake_project://models/minio_schemas/schema.yml
+[0m23:35:04.000597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77e8e7b130>]}
+[0m23:35:04.167147 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:35:04.178738 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:35:04.210811 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77eaa3d7c0>]}
+[0m23:35:04.212998 [info ] [MainThread]: Found 5 models, 2 data tests, 3 sources, 617 macros
+[0m23:35:04.214350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77e8e8ca90>]}
+[0m23:35:04.217309 [info ] [MainThread]: 
+[0m23:35:04.220146 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:35:04.222448 [info ] [MainThread]: 
+[0m23:35:04.224891 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:35:04.235148 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_documentation'
+[0m23:35:04.237023 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_minio_catalog'
+[0m23:35:04.238223 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main'
+[0m23:35:04.290252 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_documentation"
+[0m23:35:04.290784 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:35:04.291210 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:35:04.292366 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: BEGIN
+[0m23:35:04.295094 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: BEGIN
+[0m23:35:04.297677 [debug] [ThreadPool]: On list_minio_catalog_main: BEGIN
+[0m23:35:04.298991 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:04.300226 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:04.302194 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:04.318006 [debug] [ThreadPool]: SQL status: OK in 0.019 seconds
+[0m23:35:04.320544 [debug] [ThreadPool]: SQL status: OK in 0.018 seconds
+[0m23:35:04.321062 [debug] [ThreadPool]: SQL status: OK in 0.021 seconds
+[0m23:35:04.321765 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_documentation"
+[0m23:35:04.323913 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:35:04.326152 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:35:04.327520 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_documentation"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_documentation'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:04.329171 [debug] [ThreadPool]: On list_minio_catalog_main: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:04.331304 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_minio_catalog"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_minio_catalog'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:04.345614 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m23:35:04.346149 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m23:35:04.346532 [debug] [ThreadPool]: SQL status: OK in 0.014 seconds
+[0m23:35:04.348850 [debug] [ThreadPool]: On list_minio_catalog_main: ROLLBACK
+[0m23:35:04.352107 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: ROLLBACK
+[0m23:35:04.354879 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: ROLLBACK
+[0m23:35:04.356315 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main'
+[0m23:35:04.357858 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_minio_catalog'
+[0m23:35:04.359600 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_documentation'
+[0m23:35:04.360381 [debug] [ThreadPool]: On list_minio_catalog_main: Close
+[0m23:35:04.361464 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: Close
+[0m23:35:04.362591 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: Close
+[0m23:35:04.368597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '54e59cf2-46f8-4e8d-a7b2-3997e733de97', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77f12aa0d0>]}
+[0m23:35:04.374706 [debug] [Thread-1  ]: Began running node model.datalake_project.dynamic_buckets
+[0m23:35:04.375305 [debug] [Thread-2  ]: Began running node model.datalake_project.minio_buckets
+[0m23:35:04.375792 [debug] [Thread-3  ]: Began running node model.datalake_project.minio_data_catalog
+[0m23:35:04.376450 [debug] [Thread-4  ]: Began running node model.datalake_project.my_first_dbt_model
+[0m23:35:04.378974 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_documentation, now model.datalake_project.dynamic_buckets)
+[0m23:35:04.380604 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_minio_catalog, now model.datalake_project.minio_buckets)
+[0m23:35:04.382059 [debug] [Thread-3  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main, now model.datalake_project.minio_data_catalog)
+[0m23:35:04.383698 [debug] [Thread-4  ]: Acquiring new duckdb connection 'model.datalake_project.my_first_dbt_model'
+[0m23:35:04.385443 [debug] [Thread-1  ]: Began compiling node model.datalake_project.dynamic_buckets
+[0m23:35:04.386930 [debug] [Thread-2  ]: Began compiling node model.datalake_project.minio_buckets
+[0m23:35:04.388185 [debug] [Thread-3  ]: Began compiling node model.datalake_project.minio_data_catalog
+[0m23:35:04.389272 [debug] [Thread-4  ]: Began compiling node model.datalake_project.my_first_dbt_model
+[0m23:35:04.401254 [debug] [Thread-1  ]: Writing injected SQL for node "model.datalake_project.dynamic_buckets"
+[0m23:35:04.407166 [debug] [Thread-2  ]: Writing injected SQL for node "model.datalake_project.minio_buckets"
+[0m23:35:04.414364 [debug] [Thread-3  ]: Writing injected SQL for node "model.datalake_project.minio_data_catalog"
+[0m23:35:04.419784 [debug] [Thread-4  ]: Writing injected SQL for node "model.datalake_project.my_first_dbt_model"
+[0m23:35:04.431981 [debug] [Thread-2  ]: Began executing node model.datalake_project.minio_buckets
+[0m23:35:04.432714 [debug] [Thread-1  ]: Began executing node model.datalake_project.dynamic_buckets
+[0m23:35:04.433349 [debug] [Thread-4  ]: Began executing node model.datalake_project.my_first_dbt_model
+[0m23:35:04.435862 [debug] [Thread-2  ]: Finished running node model.datalake_project.minio_buckets
+[0m23:35:04.437666 [debug] [Thread-1  ]: Finished running node model.datalake_project.dynamic_buckets
+[0m23:35:04.438162 [debug] [Thread-3  ]: Began executing node model.datalake_project.minio_data_catalog
+[0m23:35:04.439370 [debug] [Thread-4  ]: Finished running node model.datalake_project.my_first_dbt_model
+[0m23:35:04.440727 [debug] [Thread-2  ]: Began running node model.datalake_project.system_dashboard
+[0m23:35:04.442291 [debug] [Thread-1  ]: Began running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:04.443861 [debug] [Thread-3  ]: Finished running node model.datalake_project.minio_data_catalog
+[0m23:35:04.446371 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly model.datalake_project.minio_buckets, now model.datalake_project.system_dashboard)
+[0m23:35:04.449065 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly model.datalake_project.dynamic_buckets, now test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05)
+[0m23:35:04.451154 [debug] [Thread-4  ]: Began running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:04.451930 [debug] [Thread-2  ]: Began compiling node model.datalake_project.system_dashboard
+[0m23:35:04.453182 [debug] [Thread-1  ]: Began compiling node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:04.454807 [debug] [Thread-4  ]: Re-using an available connection from the pool (formerly model.datalake_project.my_first_dbt_model, now test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8)
+[0m23:35:04.460652 [debug] [Thread-2  ]: Writing injected SQL for node "model.datalake_project.system_dashboard"
+[0m23:35:04.477659 [debug] [Thread-1  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05"
+[0m23:35:04.478903 [debug] [Thread-4  ]: Began compiling node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:04.489567 [debug] [Thread-4  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8"
+[0m23:35:04.497119 [debug] [Thread-2  ]: Began executing node model.datalake_project.system_dashboard
+[0m23:35:04.497712 [debug] [Thread-1  ]: Began executing node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:04.499555 [debug] [Thread-2  ]: Finished running node model.datalake_project.system_dashboard
+[0m23:35:04.499999 [debug] [Thread-4  ]: Began executing node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:04.501283 [debug] [Thread-1  ]: Finished running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:04.505087 [debug] [Thread-4  ]: Finished running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:04.508572 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:35:04.510021 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05' was properly closed.
+[0m23:35:04.512294 [debug] [MainThread]: Connection 'model.datalake_project.system_dashboard' was properly closed.
+[0m23:35:04.513652 [debug] [MainThread]: Connection 'model.datalake_project.minio_data_catalog' was properly closed.
+[0m23:35:04.514995 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8' was properly closed.
+[0m23:35:04.517590 [debug] [MainThread]: Command end result
+[0m23:35:04.592213 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:35:04.601869 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:35:04.619809 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:35:04.622632 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 5.542171, "process_in_blocks": "0", "process_kernel_time": 0.257245, "process_mem_max_rss": "176500", "process_out_blocks": "72", "process_user_time": 2.720864}
+[0m23:35:04.625561 [debug] [MainThread]: Command `dbt compile` succeeded at 23:35:04.625346 after 5.55 seconds
+[0m23:35:04.627194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77efbac730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77efa4edc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f77efa13340>]}
+[0m23:35:04.629392 [debug] [MainThread]: Flushing usage events
+[0m23:35:05.240212 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:07.189018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98ba4a790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98a9c71c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98a9c7160>]}
+
+
+============================== 23:35:07.194279 | c987f4b9-a9fe-48b5-959a-ef5613da59d0 ==============================
+[0m23:35:07.194279 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:35:07.195956 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/usr/app/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:35:07.467135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98d40ef10>]}
+[0m23:35:07.536861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98aa26070>]}
+[0m23:35:07.541389 [info ] [MainThread]: Registered adapter: duckdb=1.9.4
+[0m23:35:07.726874 [debug] [MainThread]: checksum: 44f4b502e2ddc67beed4db71ce39b63f2d3b7fc0b96e49a69b096c8f6cc370bc, vars: {}, profile: , target: , version: 1.10.7
+[0m23:35:11.208709 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:35:11.209943 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:35:11.276046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff986508130>]}
+[0m23:35:11.310725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98653ea30>]}
+[0m23:35:11.312644 [info ] [MainThread]: Found 5 models, 2 data tests, 3 sources, 617 macros
+[0m23:35:11.314383 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98653e940>]}
+[0m23:35:11.318385 [info ] [MainThread]: 
+[0m23:35:11.320388 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:35:11.322065 [info ] [MainThread]: 
+[0m23:35:11.324648 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:35:11.334704 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main'
+[0m23:35:11.336003 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_documentation'
+[0m23:35:11.337485 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_minio_catalog_main_minio_catalog'
+[0m23:35:11.449293 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:35:11.449840 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_documentation"
+[0m23:35:11.450245 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:35:11.451436 [debug] [ThreadPool]: On list_minio_catalog_main: BEGIN
+[0m23:35:11.453136 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: BEGIN
+[0m23:35:11.455548 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: BEGIN
+[0m23:35:11.457227 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:11.458739 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:11.460362 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:11.481878 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m23:35:11.483046 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m23:35:11.483832 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m23:35:11.484858 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main"
+[0m23:35:11.486388 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_documentation"
+[0m23:35:11.487812 [debug] [ThreadPool]: Using duckdb connection "list_minio_catalog_main_minio_catalog"
+[0m23:35:11.489348 [debug] [ThreadPool]: On list_minio_catalog_main: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:11.490956 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_documentation"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_documentation'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:11.492306 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "list_minio_catalog_main_minio_catalog"} */
+select
+      'minio_catalog' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_minio_catalog'
+    and lower(table_catalog) = 'minio_catalog'
+  
+[0m23:35:11.505284 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m23:35:11.505966 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m23:35:11.506541 [debug] [ThreadPool]: SQL status: OK in 0.013 seconds
+[0m23:35:11.508349 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: ROLLBACK
+[0m23:35:11.510679 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: ROLLBACK
+[0m23:35:11.513565 [debug] [ThreadPool]: On list_minio_catalog_main: ROLLBACK
+[0m23:35:11.515285 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_minio_catalog'
+[0m23:35:11.516760 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main_documentation'
+[0m23:35:11.519319 [debug] [ThreadPool]: Failed to rollback 'list_minio_catalog_main'
+[0m23:35:11.520922 [debug] [ThreadPool]: On list_minio_catalog_main_minio_catalog: Close
+[0m23:35:11.522420 [debug] [ThreadPool]: On list_minio_catalog_main_documentation: Close
+[0m23:35:11.524231 [debug] [ThreadPool]: On list_minio_catalog_main: Close
+[0m23:35:11.529173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c987f4b9-a9fe-48b5-959a-ef5613da59d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98d1474c0>]}
+[0m23:35:11.534508 [debug] [Thread-1  ]: Began running node model.datalake_project.dynamic_buckets
+[0m23:35:11.535073 [debug] [Thread-2  ]: Began running node model.datalake_project.minio_buckets
+[0m23:35:11.535722 [debug] [Thread-3  ]: Began running node model.datalake_project.minio_data_catalog
+[0m23:35:11.536226 [debug] [Thread-4  ]: Began running node model.datalake_project.my_first_dbt_model
+[0m23:35:11.537237 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main, now model.datalake_project.dynamic_buckets)
+[0m23:35:11.539712 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_documentation, now model.datalake_project.minio_buckets)
+[0m23:35:11.541445 [debug] [Thread-3  ]: Re-using an available connection from the pool (formerly list_minio_catalog_main_minio_catalog, now model.datalake_project.minio_data_catalog)
+[0m23:35:11.543105 [debug] [Thread-4  ]: Acquiring new duckdb connection 'model.datalake_project.my_first_dbt_model'
+[0m23:35:11.544683 [debug] [Thread-1  ]: Began compiling node model.datalake_project.dynamic_buckets
+[0m23:35:11.546139 [debug] [Thread-2  ]: Began compiling node model.datalake_project.minio_buckets
+[0m23:35:11.547825 [debug] [Thread-3  ]: Began compiling node model.datalake_project.minio_data_catalog
+[0m23:35:11.549240 [debug] [Thread-4  ]: Began compiling node model.datalake_project.my_first_dbt_model
+[0m23:35:11.560636 [debug] [Thread-1  ]: Writing injected SQL for node "model.datalake_project.dynamic_buckets"
+[0m23:35:11.566143 [debug] [Thread-2  ]: Writing injected SQL for node "model.datalake_project.minio_buckets"
+[0m23:35:11.573302 [debug] [Thread-3  ]: Writing injected SQL for node "model.datalake_project.minio_data_catalog"
+[0m23:35:11.578207 [debug] [Thread-4  ]: Writing injected SQL for node "model.datalake_project.my_first_dbt_model"
+[0m23:35:11.588001 [debug] [Thread-1  ]: Began executing node model.datalake_project.dynamic_buckets
+[0m23:35:11.588856 [debug] [Thread-3  ]: Began executing node model.datalake_project.minio_data_catalog
+[0m23:35:11.590537 [debug] [Thread-2  ]: Began executing node model.datalake_project.minio_buckets
+[0m23:35:11.591451 [debug] [Thread-1  ]: Finished running node model.datalake_project.dynamic_buckets
+[0m23:35:11.592024 [debug] [Thread-4  ]: Began executing node model.datalake_project.my_first_dbt_model
+[0m23:35:11.594126 [debug] [Thread-3  ]: Finished running node model.datalake_project.minio_data_catalog
+[0m23:35:11.596232 [debug] [Thread-2  ]: Finished running node model.datalake_project.minio_buckets
+[0m23:35:11.597736 [debug] [Thread-1  ]: Began running node model.datalake_project.system_dashboard
+[0m23:35:11.599584 [debug] [Thread-4  ]: Finished running node model.datalake_project.my_first_dbt_model
+[0m23:35:11.601954 [debug] [Thread-3  ]: Began running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:11.604441 [debug] [Thread-2  ]: Began running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:11.606225 [debug] [Thread-1  ]: Re-using an available connection from the pool (formerly model.datalake_project.dynamic_buckets, now model.datalake_project.system_dashboard)
+[0m23:35:11.609965 [debug] [Thread-3  ]: Re-using an available connection from the pool (formerly model.datalake_project.minio_data_catalog, now test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8)
+[0m23:35:11.612045 [debug] [Thread-2  ]: Re-using an available connection from the pool (formerly model.datalake_project.minio_buckets, now test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05)
+[0m23:35:11.613682 [debug] [Thread-1  ]: Began compiling node model.datalake_project.system_dashboard
+[0m23:35:11.615667 [debug] [Thread-3  ]: Began compiling node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:11.617089 [debug] [Thread-2  ]: Began compiling node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:11.623059 [debug] [Thread-1  ]: Writing injected SQL for node "model.datalake_project.system_dashboard"
+[0m23:35:11.639971 [debug] [Thread-3  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8"
+[0m23:35:11.645843 [debug] [Thread-2  ]: Writing injected SQL for node "test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05"
+[0m23:35:11.654040 [debug] [Thread-1  ]: Began executing node model.datalake_project.system_dashboard
+[0m23:35:11.655431 [debug] [Thread-3  ]: Began executing node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:11.657083 [debug] [Thread-1  ]: Finished running node model.datalake_project.system_dashboard
+[0m23:35:11.657552 [debug] [Thread-2  ]: Began executing node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:11.658818 [debug] [Thread-3  ]: Finished running node test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8
+[0m23:35:11.661388 [debug] [Thread-2  ]: Finished running node test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05
+[0m23:35:11.665271 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:35:11.667264 [debug] [MainThread]: Connection 'model.datalake_project.system_dashboard' was properly closed.
+[0m23:35:11.668728 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_buckets_bucket_name.ddf791bc05' was properly closed.
+[0m23:35:11.670263 [debug] [MainThread]: Connection 'test.datalake_project.not_null_minio_data_catalog_bucket_name.94186092a8' was properly closed.
+[0m23:35:11.671752 [debug] [MainThread]: Connection 'model.datalake_project.my_first_dbt_model' was properly closed.
+[0m23:35:11.674108 [debug] [MainThread]: Command end result
+[0m23:35:11.849668 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:35:11.860403 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:35:11.880953 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:35:11.918323 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m23:35:11.920318 [info ] [MainThread]: Building catalog
+[0m23:35:11.934884 [debug] [ThreadPool]: Acquiring new duckdb connection 'minio_catalog.information_schema'
+[0m23:35:11.944160 [debug] [ThreadPool]: Using duckdb connection "minio_catalog.information_schema"
+[0m23:35:11.946244 [debug] [ThreadPool]: On minio_catalog.information_schema: BEGIN
+[0m23:35:11.948497 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:35:11.951208 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m23:35:11.952712 [debug] [ThreadPool]: Using duckdb connection "minio_catalog.information_schema"
+[0m23:35:11.955417 [debug] [ThreadPool]: On minio_catalog.information_schema: /* {"app": "dbt", "dbt_version": "1.10.7", "profile_name": "datalake_project", "target_name": "dev", "connection_name": "minio_catalog.information_schema"} */
+with relations AS (
+      select
+        t.table_name
+        , t.database_name
+        , t.schema_name
+        , 'BASE TABLE' as table_type
+        , t.comment as table_comment
+      from duckdb_tables() t
+      WHERE t.database_name = 'minio_catalog'
+      UNION ALL
+      SELECT v.view_name as table_name
+      , v.database_name
+      , v.schema_name
+      , 'VIEW' as table_type
+      , v.comment as table_comment
+      from duckdb_views() v
+      WHERE v.database_name = 'minio_catalog'
+    )
+    select
+        'minio_catalog' as table_database,
+        r.schema_name as table_schema,
+        r.table_name,
+        r.table_type,
+        r.table_comment,
+        c.column_name,
+        c.column_index as column_index,
+        c.data_type as column_type,
+        c.comment as column_comment,
+        NULL as table_owner
+    FROM relations r JOIN duckdb_columns() c ON r.schema_name = c.schema_name AND r.table_name = c.table_name
+    WHERE (upper(r.schema_name) = upper('minio_raw') or upper(r.schema_name) = upper('main_documentation') or upper(r.schema_name) = upper('main') or upper(r.schema_name) = upper('main_minio_catalog'))
+    ORDER BY
+        r.schema_name,
+        r.table_name,
+        c.column_index
+[0m23:35:11.966499 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m23:35:11.971878 [debug] [ThreadPool]: On minio_catalog.information_schema: ROLLBACK
+[0m23:35:11.973757 [debug] [ThreadPool]: Failed to rollback 'minio_catalog.information_schema'
+[0m23:35:11.976464 [debug] [ThreadPool]: On minio_catalog.information_schema: Close
+[0m23:35:11.992792 [debug] [MainThread]: Wrote artifact CatalogArtifact to /usr/app/target/catalog.json
+[0m23:35:12.083067 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:35:12.093040 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:35:12.095749 [info ] [MainThread]: Catalog written to /usr/app/target/catalog.json
+[0m23:35:12.099169 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 5.026917, "process_in_blocks": "0", "process_kernel_time": 0.212585, "process_mem_max_rss": "179292", "process_out_blocks": "0", "process_user_time": 2.864839}
+[0m23:35:12.102930 [debug] [MainThread]: Command `dbt docs generate` succeeded at 23:35:12.102631 after 5.03 seconds
+[0m23:35:12.104764 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m23:35:12.107181 [debug] [MainThread]: Connection 'minio_catalog.information_schema' was properly closed.
+[0m23:35:12.110196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98ba4a790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff98d40ef10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff9864e3520>]}
+[0m23:35:12.111822 [debug] [MainThread]: Flushing usage events
+[0m23:35:12.764421 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:14.493901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe3527e97f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe351766100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe3517660a0>]}
+
+
+============================== 23:35:14.499191 | e7ff22f1-acd6-4f72-891d-3a5f2105d2b7 ==============================
+[0m23:35:14.499191 [info ] [MainThread]: Running with dbt=1.10.7
+[0m23:35:14.500869 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/logs', 'profiles_dir': '/usr/app', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt docs serve --host 0.0.0.0 --port 8080 --no-browser', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:35:14.750731 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e7ff22f1-acd6-4f72-891d-3a5f2105d2b7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe353fa6cd0>]}
