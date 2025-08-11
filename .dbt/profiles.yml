@@ -1,0 +1,14 @@
+datalake_project:
+  target: dev
+  outputs:
+    dev:
+      type: s3
+      method: aws-keys
+      access_key_id: 'admin'  # Seu usuário do MinIO
+      secret_access_key: 'admin123'  # Sua senha do MinIO
+      bucket: 'datalake'  # Nome do bucket no MinIO
+      endpoint_url: 'http://minio:9000'  # Endereço do MinIO
+      region: 'us-east-1'  # Região (pode ser qualquer uma para MinIO)
+      threads: 4
+      database: 'datalake'  # Nome do banco de dados (pode ser qualquer nome)
+      schema: 'dbt_models'  # Schema onde os modelos serão armazenados

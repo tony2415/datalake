@@ -1,0 +1,40 @@
+2025-08-11 22:27:57 [32mINFO[m i.a.s.DatabaseEventListener(onApplicationEvent):38 - Checking configs database flyway migration version...
+2025-08-11 22:27:57 [33mWARN[m i.a.d.c.DatabaseAvailabilityCheck(check):38 - Waiting for database to become available...
+2025-08-11 22:27:57 [32mINFO[m i.a.d.c.DatabaseAvailabilityCheck(lambda$isDatabaseConnected$1):75 - Testing airbyte configs database connection...
+2025-08-11 22:27:57 [32mINFO[m i.a.d.c.DatabaseAvailabilityCheck(check):57 - Database available.
+2025-08-11 22:27:57 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:27:57 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Database: jdbc:postgresql://airbyte-db:5432/airbyte (PostgreSQL 13.21)
+2025-08-11 22:27:57 [32mINFO[m i.a.d.c.DatabaseMigrationCheck(check):46 - Current database migration version 0.
+2025-08-11 22:27:57 [32mINFO[m i.a.d.c.DatabaseMigrationCheck(check):47 - Minimum Flyway version required 0.50.48.001.
+2025-08-11 22:28:03 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:09 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:15 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:21 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:27 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:33 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:39 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:45 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:52 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:58 [32mINFO[m o.f.c.i.l.s.Slf4jLog(info):49 - Flyway Community Edition 7.14.0 by Redgate
+2025-08-11 22:28:58 [1;31mERROR[m i.m.r.Micronaut(handleStartupException):338 - Error starting Micronaut server: io.airbyte.db.check.DatabaseCheckException: Timeout while waiting for database to fulfill minimum flyway migration version..
+java.lang.RuntimeException: io.airbyte.db.check.DatabaseCheckException: Timeout while waiting for database to fulfill minimum flyway migration version..
+	at io.airbyte.server.DatabaseEventListener.onApplicationEvent(DatabaseEventListener.java:42) ~[io.airbyte-airbyte-server-0.50.48.jar:?]
+	at io.airbyte.server.DatabaseEventListener.onApplicationEvent(DatabaseEventListener.java:20) ~[io.airbyte-airbyte-server-0.50.48.jar:?]
+	at io.micronaut.context.event.ApplicationEventPublisherFactory.notifyEventListeners(ApplicationEventPublisherFactory.java:262) ~[micronaut-inject-3.10.1.jar:3.10.1]
+	at io.micronaut.context.event.ApplicationEventPublisherFactory.access$200(ApplicationEventPublisherFactory.java:60) ~[micronaut-inject-3.10.1.jar:3.10.1]
+	at io.micronaut.context.event.ApplicationEventPublisherFactory$2.publishEvent(ApplicationEventPublisherFactory.java:229) ~[micronaut-inject-3.10.1.jar:3.10.1]
+	at io.micronaut.http.server.netty.NettyHttpServer.lambda$fireStartupEvents$15(NettyHttpServer.java:600) ~[micronaut-http-server-netty-3.10.1.jar:3.10.1]
+	at java.base/java.util.Optional.ifPresent(Optional.java:178) ~[?:?]
+	at io.micronaut.http.server.netty.NettyHttpServer.fireStartupEvents(NettyHttpServer.java:594) ~[micronaut-http-server-netty-3.10.1.jar:3.10.1]
+	at io.micronaut.http.server.netty.NettyHttpServer.start(NettyHttpServer.java:298) ~[micronaut-http-server-netty-3.10.1.jar:3.10.1]
+	at io.micronaut.http.server.netty.NettyHttpServer.start(NettyHttpServer.java:104) ~[micronaut-http-server-netty-3.10.1.jar:3.10.1]
+	at io.micronaut.runtime.Micronaut.lambda$start$2(Micronaut.java:81) ~[micronaut-context-3.10.1.jar:3.10.1]
+	at java.base/java.util.Optional.ifPresent(Optional.java:178) [?:?]
+	at io.micronaut.runtime.Micronaut.start(Micronaut.java:79) [micronaut-context-3.10.1.jar:3.10.1]
+	at io.micronaut.runtime.Micronaut.run(Micronaut.java:323) [micronaut-context-3.10.1.jar:3.10.1]
+	at io.micronaut.runtime.Micronaut.run(Micronaut.java:309) [micronaut-context-3.10.1.jar:3.10.1]
+	at io.airbyte.server.Application.main(Application.java:15) [io.airbyte-airbyte-server-0.50.48.jar:?]
+Caused by: io.airbyte.db.check.DatabaseCheckException: Timeout while waiting for database to fulfill minimum flyway migration version..
+	at io.airbyte.db.check.DatabaseMigrationCheck.check(DatabaseMigrationCheck.java:51) ~[io.airbyte.airbyte-db-db-lib-0.50.48.jar:?]
+	at io.airbyte.server.DatabaseEventListener.onApplicationEvent(DatabaseEventListener.java:40) ~[io.airbyte-airbyte-server-0.50.48.jar:?]
+	... 15 more

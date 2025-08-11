@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: minio_buckets
+    description: "Lista de todos os buckets disponíveis no MinIO"
+    columns:
+      - name: bucket_name
+        description: "Nome do bucket no MinIO"
+      - name: last_modified
+        description: "Data e hora da última modificação do bucket"
+
+  - name: minio_objects
+    description: "Lista de objetos em um bucket do MinIO"
+    columns:
+      - name: bucket_name
+        description: "Nome do bucket que contém o objeto"
+      - name: object_name
+        description: "Nome do objeto (caminho completo)"
+      - name: size
+        description: "Tamanho do objeto em bytes"
+      - name: last_modified
+        description: "Data e hora da última modificação do objeto"

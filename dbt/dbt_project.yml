@@ -1,0 +1,37 @@
+name: 'datalake_project'
+version: '1.0.0'
+config-version: 2
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'datalake_project'
+
+# These configurations specify where dbt should look for different types of files.
+# The `model-paths` config, for example, states that models in this project can be
+# found in the "models/" directory.
+model-paths: ["models"]
+analysis-paths: ["analysis"]
+test-paths: ["tests"]
+seed-paths: ["data"]
+macro-paths: ["macros"]
+
+target-path: "target"  # directory which will store compiled SQL files
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+models:
+  datalake_project:
+    # Configuração para modelos de exemplo
+    example:
+      materialized: view
+      
+    # Configuração para modelos do MinIO
+    minio_schemas:
+      materialized: view
+      schema: documentation
+      tags: ['minio', 'documentation']
+      
+    # Configurações gerais
+    +persist_docs:
+      relation: true
+      columns: true
