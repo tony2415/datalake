@@ -18,7 +18,7 @@ services:
   ### 🔹 AIRBYTE - Ingestão
   # Airbyte Web UI
   airbyte-webapp:
-    image: airbyte/webapp:0.50.44
+    image: airbyte/webapp:0.50.49
     container_name: airbyte-webapp
     depends_on:
       - airbyte-server
@@ -26,10 +26,13 @@ services:
       - "8000:80"
     environment:
       - API_URL=http://airbyte-server:8001
+      - INTERNAL_API_HOST=airbyte-server:8001
+      - CONNECTOR_BUILDER_API_HOST=airbyte-server:8001
+      - KEYCLOAK_INTERNAL_HOST=airbyte-server:8001
 
   # Airbyte Server
   airbyte-server:
-    image: airbyte/server:0.50.44
+    image: airbyte/server:0.50.49
     container_name: airbyte-server
     depends_on:
       airbyte-db:
