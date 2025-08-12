@@ -96,6 +96,25 @@ Data Lake profissional com **controle de acesso granular**, **documentação aut
 - **Função**: Criar usuários, políticas, buckets
 - **Interface**: Web nativa completa
 
+### **⚠️ LIMITAÇÕES DA VERSÃO COMMUNITY**
+
+#### **🔒 MinIO Community Edition - Restrições Interface Web:**
+- ❌ **Gerenciamento de Usuários**: Não disponível na interface web
+- ❌ **Políticas IAM**: Criação limitada pela interface
+- ❌ **Gerenciamento Avançado**: Funcionalidades enterprise removidas
+- ✅ **Service Accounts**: Disponível (limitado)
+- ✅ **Access Keys**: Básico disponível
+- ✅ **Buckets**: Gerenciamento completo
+
+#### **✅ SOLUÇÃO IMPLEMENTADA:**
+```bash
+# Gerenciamento completo via linha de comando
+docker exec -it minio-admin mc admin user add local <usuario> <senha>
+docker exec -it minio-admin mc admin policy attach local <policy> --user <usuario>
+```
+
+**📋 Resultado**: Todos os usuários foram criados via comandos CLI, garantindo funcionalidade completa mesmo na versão Community.
+
 #### **🔄 Airbyte UI - Extrações**
 - **URL**: http://localhost:8000
 - **Função**: Configurar connections, monitorar syncs
@@ -156,6 +175,74 @@ flowchart LR
 1. **🥉 BRONZE (Raw)**: Dados brutos do Airbyte
 2. **🥈 SILVER (Processed)**: Dados limpos pelo dbt  
 3. **🥇 GOLD (Analytics)**: Dados para BI/Dashboards
+
+---
+
+## 🛠️ **GERENCIAMENTO DE USUÁRIOS - GUIA PRÁTICO**
+
+### **⚠️ IMPORTANTE: Versão MinIO Community**
+
+A versão Community do MinIO tem **limitações na interface web** para gerenciamento de usuários. O gerenciamento completo deve ser feito via **linha de comando**.
+
+### **📋 COMO CRIAR NOVOS USUÁRIOS:**
+
+#### **🔧 Método 1: Via Container minio-admin (Recomendado)**
+```bash
+# Conectar ao container administrativo
+docker exec -it minio-admin bash
+
+# Configurar alias para MinIO local
+mc alias set local http://minio:9000 admin admin123
+
+# Criar novo usuário
+mc admin user add local <nome_usuario> <senha>
+
+# Aplicar política existente
+mc admin policy attach local <nome_da_policy> --user <nome_usuario>
+
+# Verificar usuário criado
+mc admin user info local <nome_usuario>
+```
+
+#### **🎯 Exemplo Prático - Criar usuário de vendas:**
+```bash
+docker exec -it minio-admin bash -c "
+mc alias set local http://minio:9000 admin admin123
+mc admin user add local user_vendas senha123
+mc admin policy attach local operational-policy --user user_vendas
+mc admin user info local user_vendas
+"
+```
+
+#### **📋 Políticas Disponíveis:**
+- `academic-policy` - Acesso dados acadêmicos
+- `financial-policy` - Acesso dados financeiros
+- `hr-policy` - Acesso dados RH
+- `operational-policy` - Acesso dados operacionais
+- `analytics-policy` - Acesso analytics/PowerBI
+
+#### **🔍 Comandos Úteis:**
+```bash
+# Listar todos os usuários
+mc admin user list local
+
+# Listar políticas disponíveis
+mc admin policy list local
+
+# Remover usuário
+mc admin user remove local <nome_usuario>
+
+# Verificar permissões de um usuário
+mc admin user info local <nome_usuario>
+```
+
+### **📱 Interface Web - O que FUNCIONA:**
+- ✅ **Service Accounts**: Contas temporárias/específicas
+- ✅ **Access Keys**: Gerenciamento básico de chaves
+- ✅ **Buckets**: Criar/gerenciar buckets
+- ✅ **File Management**: Upload/download de arquivos
+- ❌ **User Management**: Não disponível
+- ❌ **IAM Policies**: Limitado
 
 ---
 
