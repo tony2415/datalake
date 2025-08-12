@@ -1,7 +1,7 @@
 ﻿version: '3.8'
 
 services:
-  ### ðŸ”¹ MINIO - Armazenamento S3
+  ### 🔹 MINIO - Armazenamento S3
   minio:
     image: minio/minio:latest
     container_name: minio
@@ -14,6 +14,17 @@ services:
       MINIO_ROOT_PASSWORD: admin123
     volumes:
       - minio-data:/data
+
+  ### 🔐 MINIO CLIENT - Administração e Segurança
+  minio-admin:
+    image: minio/mc:latest
+    container_name: minio-admin
+    depends_on:
+      - minio
+    entrypoint: ["tail", "-f", "/dev/null"]  # Keep container running
+    volumes:
+      - ./minio-security:/security
+    working_dir: /security
 
   # Airbyte Web UI
   airbyte-webapp:
@@ -29,7 +40,7 @@ services:
       - CONNECTOR_BUILDER_API_HOST=airbyte-server:8001
       - KEYCLOAK_INTERNAL_HOST=airbyte-server:8001
 
-  ### ðŸ”¹ AIRBYTE - Server
+  ### 🔹 AIRBYTE - Server
   airbyte-server:
     image: airbyte/server:0.50.48
     container_name: airbyte-server
@@ -76,7 +87,7 @@ services:
       retries: 5
       start_period: 60s
       
-  ### ðŸ”¹ TEMPORAL - OrquestraÃ§Ã£o de tarefas
+  ### 🔹 TEMPORAL - Orquestração de tarefas
   temporal:
     image: temporalio/auto-setup:1.20.2
     container_name: temporal
@@ -109,7 +120,7 @@ services:
       retries: 10
       start_period: 30s
 
-  ### ðŸ”¹ AIRBYTE - Database Migration (runs once to set up schema)
+  ### 🔹 AIRBYTE - Database Migration (runs once to set up schema)
   airbyte-bootloader:
     image: airbyte/bootloader:0.50.48
     container_name: airbyte-bootloader
@@ -127,7 +138,7 @@ services:
       - RUN_DATABASE_MIGRATION_ON_STARTUP=true
     restart: "no"
 
-  ### ðŸ”¹ DBT DOCS - DocumentaÃ§Ã£o do Data Lake MinIO com Auto-Refresh  
+  ### 🔹 DBT DOCS - Documentação do Data Lake MinIO com Auto-Refresh  
   dbt-docs:
     image: python:3.9-slim
     container_name: dbt-docs
@@ -149,4 +160,6 @@ volumes:
   airbyte-db-data:
 
 networks:
-  datalake_network:
+  default:
+    name: datalake_network
+    external: true

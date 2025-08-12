@@ -69,6 +69,72 @@ models:
       - name: refresh_interval
         description: "⏱️ Intervalo de atualização (5 minutos)"
 
+  - name: airbyte_schema_mapping
+    description: "🏗️ Mapeamento Airbyte → MinIO → dbt - Organização de schemas por modelo de dados"
+    columns:
+      - name: extraction_name
+        description: "Nome da extração no Airbyte"
+      - name: minio_bucket
+        description: "Bucket correspondente no MinIO"
+      - name: airbyte_schema
+        description: "Schema/namespace no Airbyte"
+      - name: business_area
+        description: "Área de negócio (Acadêmico, Financeiro, RH, etc.)"
+      - name: tier
+        description: "Camada dos dados (bronze/silver/gold)"
+      - name: tier_description
+        description: "Descrição detalhada da camada"
+
+  - name: airbyte_connections_guide
+    description: "🔧 Guia de Configuração das Connections do Airbyte - Como configurar cada extração"
+    columns:
+      - name: connection_name
+        description: "Nome sugerido para a connection"
+      - name: destination_bucket
+        description: "Bucket de destino no MinIO"
+      - name: destination_namespace
+        description: "Namespace/schema de destino"
+      - name: sync_mode
+        description: "Modo de sincronização recomendado"
+      - name: cron_schedule
+        description: "Agendamento cron para a extração"
+      - name: s3_destination_path
+        description: "Caminho no S3/MinIO"
+
+  - name: security_audit
+    description: "🔐 Auditoria de Segurança MinIO - Controle de usuários e políticas por área"
+    columns:
+      - name: username
+        description: "Nome do usuário MinIO configurado"
+      - name: policy_attached
+        description: "Política IAM aplicada ao usuário"
+      - name: business_area
+        description: "Área de negócio com acesso controlado"
+      - name: bucket_access
+        description: "Buckets/schemas que o usuário pode acessar"
+      - name: access_level
+        description: "Nível de acesso (restrito/amplo)"
+      - name: security_status
+        description: "Status da configuração de segurança"
+      - name: usage
+        description: "Uso previsto (PowerBI, dashboards, etc.)"
+
+  - name: architecture_dashboard
+    description: "🏗️ Dashboard Executivo da Arquitetura - Status geral do sistema Data Lake"
+    columns:
+      - name: component
+        description: "Componente do sistema (Airbyte, MinIO, dbt, etc.)"
+      - name: function
+        description: "Função do componente na arquitetura"
+      - name: status
+        description: "Status atual do componente"
+      - name: description
+        description: "Descrição detalhada do estado"
+      - name: health_indicator
+        description: "Indicador visual de saúde (🟢🟡🔴)"
+      - name: interface_url
+        description: "URL da interface web do componente"
+
 sources:
   - name: minio_raw
     description: "🔗 Fonte de dados brutos do MinIO S3"

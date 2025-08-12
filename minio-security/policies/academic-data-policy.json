@@ -1,0 +1,34 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:GetObjectVersion",
+                "s3:ListBucket",
+                "s3:ListBucketVersions"
+            ],
+            "Resource": [
+                "arn:aws:s3:::academic-data",
+                "arn:aws:s3:::academic-data/*",
+                "arn:aws:s3:::processed-academic",
+                "arn:aws:s3:::processed-academic/*"
+            ]
+        },
+        {
+            "Effect": "Deny",
+            "Action": [
+                "s3:DeleteObject",
+                "s3:DeleteBucket",
+                "s3:PutBucketPolicy"
+            ],
+            "Resource": [
+                "arn:aws:s3:::academic-data",
+                "arn:aws:s3:::academic-data/*",
+                "arn:aws:s3:::processed-academic", 
+                "arn:aws:s3:::processed-academic/*"
+            ]
+        }
+    ]
+}
